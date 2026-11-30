@@ -7,7 +7,7 @@ interface Category {
   slug: string;
   name: string;
   description: string;
-  gradient: string;
+  bg: string;
 }
 
 // ── Static curated lists ──────────────────────────────────────────────────────
@@ -511,73 +511,73 @@ const categories: Category[] = [
     slug: 'epic',
     name: 'Epic & High Fantasy',
     description: 'Grand worlds with deep lore & ancient magic',
-    gradient: 'from-purple-50 to-blue-50',
+    bg: 'bg-purple-50',
   },
   {
     slug: 'romantasy',
     name: 'Romantasy',
     description: 'Fantasy with love stories and relationships',
-    gradient: 'from-rose-50 to-pink-50',
+    bg: 'bg-rose-50',
   },
   {
     slug: 'grimdark',
     name: 'Grimdark',
     description: 'Ultra-dark, cynical world with antiheroes',
-    gradient: 'from-gray-100 to-slate-100',
+    bg: 'bg-gray-100',
   },
   {
     slug: 'urban',
     name: 'Urban / Contemporary Fantasy',
     description: 'Magic hidden in the modern world',
-    gradient: 'from-indigo-50 to-violet-50',
+    bg: 'bg-indigo-50',
   },
   {
     slug: 'dark',
     name: 'Dark Fantasy',
     description: 'Blends fantasy with horror and brutality',
-    gradient: 'from-slate-100 to-zinc-100',
+    bg: 'bg-zinc-100',
   },
   {
     slug: 'litrpg',
     name: 'LitRPG / Progression Fantasy',
     description: 'Literary role-playing story with progression',
-    gradient: 'from-blue-50 to-cyan-50',
+    bg: 'bg-blue-50',
   },
   {
     slug: 'historical',
     name: 'Historical Fantasy',
     description: 'Alternative history, often medieval with magic',
-    gradient: 'from-amber-50 to-orange-50',
+    bg: 'bg-amber-50',
   },
   {
     slug: 'academia',
     name: 'Academia Fantasy',
     description: 'Stories set in magical or specialized schools',
-    gradient: 'from-red-50 to-rose-50',
+    bg: 'bg-red-50',
   },
   {
     slug: 'mythology',
     name: 'Mythic & Folklore Fantasy',
     description: 'Inspired by myths, legends and folklore',
-    gradient: 'from-yellow-50 to-amber-50',
+    bg: 'bg-yellow-50',
   },
   {
     slug: 'swords',
     name: 'Sword & Sorcery',
     description: 'Heroic adventure, visceral magic, ancient evil',
-    gradient: 'from-cyan-50 to-teal-50',
+    bg: 'bg-teal-50',
   },
   {
     slug: 'cozy',
     name: 'Cozy Fantasy',
     description: 'Low conflict, heartwarming vibes',
-    gradient: 'from-green-50 to-emerald-50',
+    bg: 'bg-green-50',
   },
   {
     slug: 'science-fantasy',
     name: 'Science Fantasy',
     description: 'Where technology meets magic and prophecy',
-    gradient: 'from-sky-50 to-blue-50',
+    bg: 'bg-sky-50',
   },
 ];
 
@@ -586,105 +586,105 @@ const readingOrders = [
     slug: 'cosmere',
     name: "Sanderson's Cosmere",
     bookCount: 15,
-    color: 'from-violet-100 to-purple-100',
+    color: 'bg-violet-100',
     text: 'text-violet-800',
   },
   {
     slug: 'discworld',
     name: 'Discworld',
     bookCount: 41,
-    color: 'from-lime-100 to-green-100',
+    color: 'bg-lime-100',
     text: 'text-lime-800',
   },
   {
     slug: 'malazan',
     name: 'Malazan Book of the Fallen',
     bookCount: 10,
-    color: 'from-stone-100 to-zinc-200',
+    color: 'bg-stone-100',
     text: 'text-stone-800',
   },
   {
     slug: 'rick-riordan',
     name: 'Rick Riordan Mythology Universe',
     bookCount: 20,
-    color: 'from-sky-100 to-blue-100',
+    color: 'bg-sky-100',
     text: 'text-sky-800',
   },
   {
     slug: 'sarah-j-maas',
     name: 'Sarah J. Maas Universe',
     bookCount: 13,
-    color: 'from-rose-100 to-pink-100',
+    color: 'bg-rose-100',
     text: 'text-rose-800',
   },
   {
     slug: 'robin-hobb',
     name: 'Realm of the Elderlings',
     bookCount: 16,
-    color: 'from-emerald-100 to-teal-100',
+    color: 'bg-emerald-100',
     text: 'text-emerald-800',
   },
   {
     slug: 'first-law',
     name: 'The First Law',
     bookCount: 10,
-    color: 'from-zinc-100 to-slate-200',
+    color: 'bg-zinc-100',
     text: 'text-zinc-800',
   },
   {
     slug: 'wheel-of-time',
     name: 'The Wheel of Time',
     bookCount: 14,
-    color: 'from-amber-100 to-yellow-100',
+    color: 'bg-amber-100',
     text: 'text-amber-800',
   },
   {
     slug: 'stormlight',
     name: 'The Stormlight Archive',
     bookCount: 5,
-    color: 'from-blue-100 to-indigo-100',
+    color: 'bg-blue-100',
     text: 'text-blue-800',
   },
   {
     slug: 'empyrean',
     name: 'The Empyrean',
     bookCount: 3,
-    color: 'from-sky-100 to-blue-100',
+    color: 'bg-sky-100',
     text: 'text-sky-800',
   },
   {
     slug: 'blood-and-ash',
     name: 'Blood and Ash',
     bookCount: 8,
-    color: 'from-red-100 to-rose-100',
+    color: 'bg-red-100',
     text: 'text-red-800',
   },
   {
     slug: 'kingkiller',
     name: 'The Kingkiller Chronicle',
     bookCount: 3,
-    color: 'from-teal-100 to-cyan-100',
+    color: 'bg-teal-100',
     text: 'text-teal-800',
   },
   {
     slug: 'dresden-files',
     name: 'The Dresden Files',
     bookCount: 17,
-    color: 'from-orange-100 to-amber-100',
+    color: 'bg-orange-100',
     text: 'text-orange-800',
   },
   {
     slug: 'throne-of-glass',
     name: 'Throne of Glass',
     bookCount: 8,
-    color: 'from-fuchsia-100 to-pink-100',
+    color: 'bg-fuchsia-100',
     text: 'text-fuchsia-800',
   },
   {
     slug: 'witcher',
     name: 'The Witcher',
     bookCount: 8,
-    color: 'from-yellow-100 to-amber-100',
+    color: 'bg-yellow-100',
     text: 'text-yellow-800',
   },
 ];
@@ -1740,7 +1740,7 @@ export default function CategoryGrid({
         const slug = b.slug ?? getSlug(b.title);
         const coverSrc = b.cover ?? getCoverSrc(b.title, slug);
         const img = (
-          <div className="shrink-0 w-17 h-25.5 rounded-lg overflow-hidden bg-linear-to-br from-purple-100 to-blue-100 shadow-sm hover:shadow-md transition-shadow">
+          <div className="shrink-0 w-17 h-25.5 rounded-lg overflow-hidden bg-purple-100 shadow-sm hover:shadow-md transition-shadow">
             <img
               src={coverSrc}
               alt={b.title}
@@ -1807,7 +1807,7 @@ export default function CategoryGrid({
               } ${i >= 6 && !showAllCats ? 'hidden sm:block' : ''}`}
             >
               <div
-                className={`absolute inset-0 bg-linear-to-br ${cat.gradient} transition-opacity ${selectedCategory === cat.slug ? 'opacity-100' : 'opacity-30 group-hover:opacity-100'}`}
+                className={`absolute inset-0 ${cat.bg} transition-opacity ${selectedCategory === cat.slug ? 'opacity-100' : 'opacity-30 group-hover:opacity-100'}`}
               />
               <div className="relative">
                 <div className="font-semibold text-lg">{cat.name}</div>
@@ -1832,7 +1832,7 @@ export default function CategoryGrid({
 
       <div className="mt-6 flex flex-col gap-6">
         {/* Book of the Week */}
-        <div className="rounded-lg border bg-linear-to-br from-yellow-50 to-amber-50 p-5">
+        <div className="rounded-lg border bg-amber-50 p-5">
           <div className="flex items-center gap-2 mb-4">
             <span className="text-lg">📖</span>
             <h3 className="font-semibold text-amber-900">
@@ -1926,7 +1926,7 @@ export default function CategoryGrid({
 
         {/* Top Rated */}
         {topRated.length > 0 && (
-          <div className="rounded-lg border bg-linear-to-br from-violet-50 to-purple-50 p-5">
+          <div className="rounded-lg border bg-violet-50 p-5">
             <div className="flex items-center gap-2 mb-3">
               <span className="text-lg">⭐</span>
               <h3 className="font-semibold text-violet-900">Top Rated</h3>
@@ -1950,7 +1950,7 @@ export default function CategoryGrid({
 
         {/* New Releases */}
         {newReleases.length > 0 && (
-          <div className="rounded-lg border bg-linear-to-br from-emerald-50 to-teal-50 p-5">
+          <div className="rounded-lg border bg-emerald-50 p-5">
             <div className="flex items-center gap-2 mb-3">
               <span className="text-lg">✨</span>
               <h3 className="font-semibold text-emerald-900">
@@ -1970,7 +1970,7 @@ export default function CategoryGrid({
         )}
 
         {/* Community Favorites */}
-        <div className="rounded-lg border bg-linear-to-br from-orange-50 to-amber-50 p-5">
+        <div className="rounded-lg border bg-orange-50 p-5">
           <div className="flex items-center gap-2 mb-3">
             <span className="text-lg">🔥</span>
             <h3 className="font-semibold text-orange-900">
@@ -1998,7 +1998,7 @@ export default function CategoryGrid({
         </div>
 
         {/* If You Liked... */}
-        <div className="rounded-lg border bg-linear-to-br from-rose-50 to-pink-50 p-5">
+        <div className="rounded-lg border bg-rose-50 p-5">
           <div className="flex items-center gap-2 mb-3">
             <span className="text-lg">💡</span>
             <h3 className="font-semibold text-rose-900">If You Liked…</h3>
@@ -2021,7 +2021,7 @@ export default function CategoryGrid({
                 title={`Books like ${b.title}`}
               >
                 <div className="w-17">
-                  <div className="w-17 h-25.5 rounded-lg overflow-hidden bg-linear-to-br from-rose-100 to-pink-100 shadow-sm hover:shadow-md transition-shadow">
+                  <div className="w-17 h-25.5 rounded-lg overflow-hidden bg-rose-100 shadow-sm hover:shadow-md transition-shadow">
                     <img
                       src={getCoverSrc(b.dbTitle ?? b.title)}
                       alt={b.title}
@@ -2042,7 +2042,7 @@ export default function CategoryGrid({
         </div>
 
         {/* Popular Reading Orders */}
-        <div className="rounded-lg border bg-linear-to-br from-indigo-50 to-blue-50 p-5">
+        <div className="rounded-lg border bg-indigo-50 p-5">
           <div className="flex items-center gap-2 mb-3">
             <span className="text-lg">📚</span>
             <h3 className="font-semibold text-indigo-900">
@@ -2076,7 +2076,7 @@ export default function CategoryGrid({
                     />
                   ) : (
                     <div
-                      className={`w-full h-full bg-linear-to-br ${s.color}`}
+                      className={`w-full h-full ${s.color}`}
                     />
                   )}
                   <div className="absolute inset-0 bg-linear-to-t from-black/80 via-black/20 to-transparent" />

@@ -367,7 +367,7 @@ const BookDisplay: React.FC<BookDisplayProps> = ({ genre, audience: audienceProp
             const dl = (book.darkness_level != null && book.darkness_level >= 1) ? book.darkness_level : null;
             const CardContent = (
               <>
-                <div className="relative w-28 sm:w-32 shrink-0 self-stretch bg-linear-to-br from-purple-100 to-blue-100">
+                <div className="relative w-28 sm:w-32 shrink-0 self-stretch bg-purple-100">
                   <img
                     src={book.cover_url || (book.isbn ? `https://covers.openlibrary.org/b/isbn/${book.isbn}-M.jpg?default=false` : '/grimplaceholder.png')}
                     alt={book.title}

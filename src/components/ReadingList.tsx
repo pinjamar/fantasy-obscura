@@ -153,7 +153,7 @@ export default function ReadingList() {
                   )}
                 </div>
               ) : (
-                <div className="relative h-44 bg-linear-to-br from-purple-100 to-blue-100 flex items-center justify-center">
+                <div className="relative h-44 bg-purple-100 flex items-center justify-center">
                   <span className="text-4xl">📖</span>
                   {dl != null && (
                     <div className="absolute top-2 right-2 bg-black/60 text-white text-xs px-2 py-1 rounded-full">

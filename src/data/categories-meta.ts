@@ -6,7 +6,7 @@
 export interface CategoryMeta {
   name: string;
   genre: string | string[];
-  gradient: string;
+  bg: string;
   border: string;
   accent: string;
   icon: string;
@@ -26,7 +26,7 @@ export const CATEGORIES_META: Record<string, CategoryMeta> = {
   epic: {
     name: 'Epic & High Fantasy',
     genre: ['Epic Fantasy', 'High Fantasy'],
-    gradient: 'from-purple-50 to-blue-50',
+    bg: 'bg-purple-50',
     border: 'border-purple-200',
     accent: 'text-purple-700',
     icon: '⚔️',
@@ -137,7 +137,7 @@ export const CATEGORIES_META: Record<string, CategoryMeta> = {
   romantasy: {
     name: 'Romantasy',
     genre: 'Romantic Fantasy',
-    gradient: 'from-rose-50 to-pink-50',
+    bg: 'bg-rose-50',
     border: 'border-rose-200',
     accent: 'text-rose-700',
     icon: '🌹',
@@ -257,7 +257,7 @@ export const CATEGORIES_META: Record<string, CategoryMeta> = {
   swords: {
     name: 'Sword & Sorcery',
     genre: 'Sword & Sorcery',
-    gradient: 'from-cyan-50 to-teal-50',
+    bg: 'bg-teal-50',
     border: 'border-teal-200',
     accent: 'text-teal-700',
     icon: '🗡️',
@@ -357,7 +357,7 @@ export const CATEGORIES_META: Record<string, CategoryMeta> = {
   dark: {
     name: 'Dark Fantasy',
     genre: ['Dark Fantasy', 'Horror Fantasy'],
-    gradient: 'from-slate-100 to-zinc-100',
+    bg: 'bg-zinc-100',
     border: 'border-zinc-300',
     accent: 'text-zinc-700',
     icon: '🌑',
@@ -432,18 +432,18 @@ export const CATEGORIES_META: Record<string, CategoryMeta> = {
         'The Long Price Quartet',
         'All the Seas of the World',
         'A Memory Called Empire',
-        'The Grief of Stones',
-        'The Dragon Republic',
-        'Jade Legacy',
+        'The Grey Bastards',
+        'Gideon the Ninth',
+        'The Sword of Kaigen',
         'Black Sun',
         'The Jasmine Throne',
-        'The Broken Kingdoms',
+        'Malice',
         'The Hundred Thousand Kingdoms',
-        'Midnight Tides',
-        'The Thousandfold Thought',
-        'The Light of All That Falls',
+        'The Red Knight',
+        'The Darkness That Comes Before',
+        'Senlin Ascends',
         'Blackwing',
-        'The Scar',
+        'Perdido Street Station',
         'The Golem and the Jinni',
         'The First Fifteen Lives of Harry August',
         'City of Last Chances',
@@ -451,23 +451,23 @@ export const CATEGORIES_META: Record<string, CategoryMeta> = {
     },
     editorial: {
       allTimeGreats: {
-        intro: `Dark fantasy sits at the intersection of horror, tragedy, and the fantastical — the category for books where consequence is real and not everything gets resolved. The dominant darkness level across this catalogue is 🕯️4 (Dark), but the range runs from quietly unsettling (🕯️2) to genuinely brutal (🕯️5). These all-time greats are the books where the darkness earns its place rather than existing as decoration.`,
-        howToUse: `For historically-grounded tragedy that handles atrocity without flinching, begin with *The Poppy War* (🕯️5 — WWII China-inspired, brutal and earned). Readers who prefer nihilistic character studies over large-scale battles should start with *Prince of Thorns*. *Nevernight* is the most propulsive entry — assassin-school pacing with sharp wit, if you want momentum over weight. For the most ambitious and structurally unconventional experience, *The Fifth Season* — NK Jemisin's second-person epic — and *Gardens of the Moon* — Erikson's deliberately hostile opening — are the two that demand the most and reward the most. Fonda Lee's *Jade City* is the standout for readers who want Asian-gangster-inspired dark fantasy at 🕯️4, densely plotted and unlike anything else here. For something more politically devastating than violently brutal, *The Traitor Baru Cormorant* is the outlier — economics and colonialism as horror.`,
+        intro: `Dark fantasy sits at the intersection of horror, tragedy, and the fantastical: the category for books where consequence is real and not everything gets resolved. The dominant darkness level across this catalogue is 🕯️4 (Dark), but the range runs from quietly unsettling (🕯️2) to genuinely brutal (🕯️5). These all-time greats are the books where the darkness earns its place rather than existing as decoration.`,
+        howToUse: `For historically-grounded tragedy that handles atrocity without flinching, begin with *The Poppy War* (🕯️5, WWII China-inspired, brutal and earned). Readers who prefer nihilistic character studies over large-scale battles should start with *Prince of Thorns*. *Nevernight* is the most propulsive entry: assassin-school pacing with sharp wit, if you want momentum over weight. For the most ambitious and structurally unconventional experience, *The Fifth Season* (NK Jemisin's second-person epic) and *Gardens of the Moon* (Erikson's deliberately hostile opening) are the two that demand the most and reward the most. Fonda Lee's *Jade City* is the standout for readers who want Asian-gangster-inspired dark fantasy at 🕯️4, densely plotted and unlike anything else here. For something more politically devastating than violently brutal, *The Traitor Baru Cormorant* is the outlier: economics and colonialism as horror.`,
       },
       startWith: {
-        intro: `This genre has a reputation for being brutal, and it's not entirely undeserved — our database shows 🕯️4 as the most common darkness rating in dark fantasy. But there's significant middle ground between lighthearted and soul-crushing, and these starting points live there. They introduce the genre's core qualities — dread, weight, moral complexity — without the utter hopelessness that defines the deepest cuts. Darkness (🕯️) and heat (🔥) ratings are shown for every entry.`,
-        howToUse: `The list splits into two registers. For folk-horror and gothic atmosphere (🕯️2-3), *Uprooted* and *Spinning Silver* are the cleanest entry points — both standalone, both rooted in Slavic fairy tale dread. *Mexican Gothic* and *The Bear and the Nightingale* offer the same atmosphere with more horror weight. *Piranesi* is the outlier: a short, strange literary puzzle-box at 🕯️2, unlike anything else here. For propulsive military dark, *Half a King* and *Kings of the Wyld* are the lowest-friction entries — 🕯️3, fast, character-driven. *Ninth House* bridges both registers — gothic atmosphere with urban consequence — and is the best pick for readers who can't decide between the two sides of this list.`,
+        intro: `This genre has a reputation for being brutal, and it's not entirely undeserved: our database shows 🕯️4 as the most common darkness rating in dark fantasy. But there's significant middle ground between lighthearted and soul-crushing, and these starting points live there. They introduce the genre's core qualities (dread, weight, moral complexity) without the utter hopelessness that defines the deepest cuts. Darkness (🕯️) and heat (🔥) ratings are shown for every entry.`,
+        howToUse: `The list splits into two registers. For folk-horror and gothic atmosphere (🕯️2-3), *Uprooted* and *Spinning Silver* are the cleanest entry points: both standalone, both rooted in Slavic fairy tale dread. *Mexican Gothic* and *The Bear and the Nightingale* offer the same atmosphere with more horror weight. *Piranesi* is the outlier: a short, strange literary puzzle-box at 🕯️2, unlike anything else here. For propulsive military dark, *Half a King* and *Kings of the Wyld* are the lowest-friction entries: 🕯️3, fast, character-driven. *Ninth House* bridges both registers (gothic atmosphere with urban consequence) and is the best pick for readers who can't decide between the two sides of this list.`,
       },
       hiddenGems: {
-        intro: `The dark fantasy bestseller list recycles the same handful of authors. Below that tier is a rich catalogue of books with genuine vision and smaller audiences — overlooked because their marketing was smaller, their publisher was independent, or their ideas were too specific for mass appeal. Lower ratings here are consistently signs of niche appeal, not quality problems. Darkness (🕯️) and heat (🔥) ratings show you exactly what kind of dark each one is.`,
-        howToUse: `*Empire of Sand* and *The Jasmine Throne* are the best entry points for readers wanting non-Western dark fantasy with genuine atmosphere — both Tasha Suri, both South Asian-myth-rooted, both 🕯️3. *Black Sun* is the Indigenous American-inspired pick — Roanhorse's dark mythology hits differently from the European defaults on most lists. *The Hundred Thousand Kingdoms* is the outlier that almost belongs on the ATG: NK Jemisin's debut is intimate and structurally unlike most epic dark fantasy. *Blackwing* is the pick for readers who want grimy noir detective energy inside a dark fantasy world. *The First Fifteen Lives of Harry August* is the crossover pick — time-loop literary fiction that earns its dark fantasy classification without leaning on violence.`,
+        intro: `The dark fantasy bestseller list recycles the same handful of authors. Below that tier is a rich catalogue of books with genuine vision and smaller audiences: overlooked because their marketing was smaller, their publisher was independent, or their ideas were too specific for mass appeal. Lower ratings here are consistently signs of niche appeal, not quality problems. Darkness (🕯️) and heat (🔥) ratings show you exactly what kind of dark each one is.`,
+        howToUse: `*Empire of Sand* and *The Jasmine Throne* are the best entry points for readers wanting non-Western dark fantasy with genuine atmosphere: both Tasha Suri, both South Asian-myth-rooted, both 🕯️3. *Black Sun* is the Indigenous American-inspired pick: Roanhorse's dark mythology hits differently from the European defaults on most lists. *The Hundred Thousand Kingdoms* is the outlier that almost belongs on the ATG: NK Jemisin's debut is intimate and structurally unlike most epic dark fantasy. *Blackwing* is the pick for readers who want grimy noir detective energy inside a dark fantasy world. *The First Fifteen Lives of Harry August* is the crossover pick: time-loop literary fiction that earns its dark fantasy classification without leaning on violence.`,
       },
     },
   },
   urban: {
     name: 'Urban / Contemporary Fantasy',
     genre: ['Urban Fantasy', 'Contemporary Fantasy'],
-    gradient: 'from-indigo-50 to-violet-50',
+    bg: 'bg-indigo-50',
     border: 'border-indigo-200',
     accent: 'text-indigo-700',
     icon: '🌆',
@@ -581,7 +581,7 @@ export const CATEGORIES_META: Record<string, CategoryMeta> = {
   grimdark: {
     name: 'Grimdark',
     genre: ['Grimdark', 'War Fantasy'],
-    gradient: 'from-gray-100 to-slate-100',
+    bg: 'bg-gray-100',
     border: 'border-gray-300',
     accent: 'text-gray-700',
     icon: '💀',
@@ -701,7 +701,7 @@ export const CATEGORIES_META: Record<string, CategoryMeta> = {
   historical: {
     name: 'Historical Fantasy',
     genre: 'Historical Fantasy',
-    gradient: 'from-amber-50 to-orange-50',
+    bg: 'bg-amber-50',
     border: 'border-amber-200',
     accent: 'text-amber-700',
     icon: '📜',
@@ -802,7 +802,7 @@ export const CATEGORIES_META: Record<string, CategoryMeta> = {
   academia: {
     name: 'Academia Fantasy',
     genre: 'Academia Fantasy',
-    gradient: 'from-red-50 to-rose-50',
+    bg: 'bg-red-50',
     border: 'border-red-200',
     accent: 'text-red-700',
     icon: '🎓',
@@ -909,7 +909,7 @@ export const CATEGORIES_META: Record<string, CategoryMeta> = {
   mythology: {
     name: 'Mythic & Folklore Fantasy',
     genre: ['Mythic Fantasy', 'Folklore Fantasy'],
-    gradient: 'from-yellow-50 to-amber-50',
+    bg: 'bg-yellow-50',
     border: 'border-yellow-200',
     accent: 'text-yellow-700',
     icon: '🏺',
@@ -1013,7 +1013,7 @@ export const CATEGORIES_META: Record<string, CategoryMeta> = {
   cozy: {
     name: 'Cozy Fantasy',
     genre: ['Cozy Fantasy', 'Humorous Fantasy'],
-    gradient: 'from-green-50 to-emerald-50',
+    bg: 'bg-green-50',
     border: 'border-green-200',
     accent: 'text-green-700',
     icon: '☕',
@@ -1117,7 +1117,7 @@ export const CATEGORIES_META: Record<string, CategoryMeta> = {
   litrpg: {
     name: 'LitRPG / Progression Fantasy',
     genre: ['LitRPG', 'Progression Fantasy'],
-    gradient: 'from-blue-50 to-cyan-50',
+    bg: 'bg-blue-50',
     border: 'border-blue-200',
     accent: 'text-blue-700',
     icon: '🎮',
@@ -1215,7 +1215,7 @@ export const CATEGORIES_META: Record<string, CategoryMeta> = {
   'science-fantasy': {
     name: 'Science Fantasy',
     genre: ['Science Fantasy', 'Steampunk Fantasy'],
-    gradient: 'from-sky-50 to-blue-50',
+    bg: 'bg-sky-50',
     border: 'border-sky-200',
     accent: 'text-sky-700',
     icon: '🔭',

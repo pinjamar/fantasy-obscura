@@ -390,7 +390,7 @@ export default function MyShelf({ userEmail, initialName, initialAvatar }: MyShe
                 <a
                   href={href ?? '#'}
                   onClick={(e) => { if (draggedId) e.preventDefault(); }}
-                  className={`block relative w-full aspect-2/3 rounded-lg overflow-hidden bg-linear-to-br from-purple-100 to-blue-100 shadow-sm transition-all ${isOver && !isDragging ? 'ring-2 ring-purple-400' : 'hover:shadow-md'}`}
+                  className={`block relative w-full aspect-2/3 rounded-lg overflow-hidden bg-purple-100 shadow-sm transition-all ${isOver && !isDragging ? 'ring-2 ring-purple-400' : 'hover:shadow-md'}`}
                 >
                   {book.cover_url ? (
                     <img

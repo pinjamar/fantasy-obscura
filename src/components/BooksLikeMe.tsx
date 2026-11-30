@@ -116,7 +116,7 @@ export default function BooksLikeMe() {
   }
 
   return (
-    <div className="mt-8 mb-12 rounded-2xl border-2 border-purple-300 bg-linear-to-br from-purple-50 via-indigo-50 to-purple-50 p-6 shadow-md shadow-purple-100">
+    <div className="mt-8 mb-12 rounded-2xl border-2 border-purple-300 bg-purple-50 p-6 shadow-md shadow-purple-100">
       <div className="mb-5">
         <div className="flex items-center gap-2.5 mb-1.5">
           <h2 className="text-xl font-bold text-zinc-900 tracking-tight">Book Recommender</h2>

@@ -5,6 +5,7 @@ import { BOOKS_LIKE } from '../../../data/books-like';
 import { supabaseClient } from '../../../lib/supabaseClient';
 import { normalizeCoverUrl } from '../../../lib/covers';
 import { renderEditorial, splitEditorialParagraphs } from '../../../lib/render-editorial';
+import { getTropeIcon } from '../../../lib/trope-icons';
 
 const DARKNESS_MAP: Record<string, number> = {
   lighthearted: 1, mild: 2, moderate: 3, dark: 4, brutal: 5,
@@ -70,7 +71,6 @@ const related = [
   ...PUBLIC_TROPES.filter((t) => t.slug !== slug && t.category === trope.category),
   ...PUBLIC_TROPES.filter((t) => t.slug !== slug && t.category !== trope.category),
 ].slice(0, 4);
-const SLOT_EMOJIS = ['🗡️', '🌙', '🔮', '🐉'];
 
 const authorCountMap = new Map<string, number>();
 for (const b of books ?? []) {
@@ -235,9 +235,9 @@ const breadcrumbJsonLd = JSON.stringify({
           {booksLikeEntries.map(({ slug: guideSlug, title }) => (
             <a
               href={`/books-like/${guideSlug}/`}
-              class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl border border-purple-200 bg-purple-50/60 text-sm text-purple-800 hover:border-purple-400 hover:bg-purple-100/60 transition-colors font-medium"
+              class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl border border-amber-200 bg-amber-50/60 text-sm text-amber-900 hover:border-amber-400 hover:bg-amber-100/60 transition-colors font-medium"
             >
-              📖 {title}
+              {title}
             </a>
           ))}
         </div>
@@ -248,12 +248,12 @@ const breadcrumbJsonLd = JSON.stringify({
       <section class="mb-10">
         <h2 class="text-lg font-semibold mb-3 text-zinc-800">Related Tropes</h2>
         <div class="grid grid-cols-2 gap-3">
-          {related.map((t, i) => (
+          {related.map((t) => (
             <a
               href={`/tropes/${t.slug}/`}
               class="flex items-start gap-2.5 rounded-xl border border-zinc-200 px-4 py-3 hover:border-purple-300 hover:bg-purple-50/40 transition-colors group"
             >
-              <span class="text-lg leading-none mt-0.5">{SLOT_EMOJIS[i]}</span>
+              <span class="text-lg leading-none mt-0.5">{getTropeIcon(t.slug)}</span>
               <div class="min-w-0">
                 <p class="text-sm font-medium text-zinc-800 group-hover:text-purple-700 transition-colors leading-snug">{t.name}</p>
                 <p class="text-xs text-zinc-400 mt-0.5 line-clamp-1">{t.description}</p>
@@ -298,16 +298,15 @@ const breadcrumbJsonLd = JSON.stringify({
     {editorialFaqItems.length > 0 && (
       <section class="mb-10">
         <div class="flex items-center gap-1.5 mb-2">
-          <span class="text-base">❓</span>
-          <h2 class="text-xs font-semibold text-purple-600 uppercase tracking-widest">FAQ</h2>
+          <h2 class="text-xs font-semibold text-amber-800 uppercase tracking-widest">FAQ</h2>
         </div>
-        <div class="rounded-xl border border-purple-200 bg-purple-50/40 divide-y divide-purple-100 overflow-hidden">
+        <div class="rounded-xl border border-amber-200 bg-amber-50/40 divide-y divide-amber-100 overflow-hidden">
           {editorialFaqItems.map(({ q, a }) => (
             <details class="group px-4">
               <summary class="flex items-center justify-between gap-3 py-2.5 cursor-pointer list-none text-xs font-medium text-zinc-800 hover:text-zinc-900 transition-colors">
                 <span>{q}</span>
-                <span class="shrink-0 text-purple-400 font-light group-open:hidden">+</span>
-                <span class="shrink-0 text-purple-400 font-light hidden group-open:block">−</span>
+                <span class="shrink-0 text-amber-500 font-light group-open:hidden">+</span>
+                <span class="shrink-0 text-amber-500 font-light hidden group-open:block">−</span>
               </summary>
               <p class="pb-3 text-xs text-zinc-600 leading-relaxed">{a}</p>
             </details>
