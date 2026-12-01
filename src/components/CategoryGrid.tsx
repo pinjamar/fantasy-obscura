@@ -691,6 +691,7 @@ const readingOrders = [
 
 interface BookOfWeekEntry {
   title: string;
+  slug: string;
   author: string;
   blurb: string;
   darkness: number;
@@ -709,6 +710,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
   general: [
     {
       title: 'The Name of the Wind',
+      slug: 'the-name-of-the-wind',
       author: 'Patrick Rothfuss',
       darkness: 3,
       tropes: ['Chosen One', 'Magic School', 'Unreliable Narrator'],
@@ -717,6 +719,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'The Way of Kings',
+      slug: 'the-way-of-kings',
       author: 'Brandon Sanderson',
       darkness: 3,
       tropes: ['Epic World-Building', 'Hard Magic System', 'Redemption'],
@@ -725,6 +728,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'Piranesi',
+      slug: 'piranesi',
       author: 'Susanna Clarke',
       darkness: 2,
       tropes: ['Mystery', 'Unreliable Narrator', 'Strange Worlds'],
@@ -733,6 +737,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'The Lies of Locke Lamora',
+      slug: 'the-lies-of-locke-lamora',
       author: 'Scott Lynch',
       darkness: 4,
       tropes: ['Heist', 'Found Family', 'Con Artists'],
@@ -741,6 +746,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'A Memory Called Empire',
+      slug: 'a-memory-called-empire',
       author: 'Arkady Martine',
       darkness: 2,
       tropes: ['Political Intrigue', 'Space Empire', 'Identity'],
@@ -749,6 +755,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'The Poppy War',
+      slug: 'the-poppy-war',
       author: 'R.F. Kuang',
       darkness: 5,
       tropes: ['War', 'Magic Academy', 'Chosen One'],
@@ -757,6 +764,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'Legends & Lattes',
+      slug: 'legends-and-lattes',
       author: 'Travis Baldree',
       darkness: 1,
       tropes: ['Cozy', 'Found Family', 'Retirement'],
@@ -765,6 +773,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'Red Rising',
+      slug: 'red-rising',
       author: 'Pierce Brown',
       darkness: 4,
       tropes: ['Rebellion', 'Class Warfare', 'Undercover'],
@@ -773,6 +782,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'Six of Crows',
+      slug: 'six-of-crows',
       author: 'Leigh Bardugo',
       darkness: 3,
       tropes: ['Heist', 'Found Family', 'Enemies to Lovers'],
@@ -781,6 +791,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'Good Omens',
+      slug: 'good-omens',
       author: 'Terry Pratchett & Neil Gaiman',
       darkness: 1,
       tropes: ['Buddy Comedy', 'Apocalypse', 'Unlikely Alliance'],
@@ -791,6 +802,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
   epic: [
     {
       title: 'The Way of Kings',
+      slug: 'the-way-of-kings',
       author: 'Brandon Sanderson',
       darkness: 3,
       tropes: ['Hard Magic System', 'Epic World-Building', 'Redemption Arc'],
@@ -799,6 +811,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'The Eye of the World',
+      slug: 'the-eye-of-the-world',
       author: 'Robert Jordan',
       darkness: 2,
       tropes: ['Chosen One', 'Epic Quest', 'Prophecy'],
@@ -807,6 +820,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'The Blade Itself',
+      slug: 'the-blade-itself',
       author: 'Joe Abercrombie',
       darkness: 4,
       tropes: ['Antihero', 'Subverted Tropes', 'Political Intrigue'],
@@ -815,6 +829,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'The Fifth Season',
+      slug: 'the-fifth-season',
       author: 'N.K. Jemisin',
       darkness: 4,
       tropes: ['Apocalypse', 'Second Person POV', 'Oppression'],
@@ -823,6 +838,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'The Name of the Wind',
+      slug: 'the-name-of-the-wind',
       author: 'Patrick Rothfuss',
       darkness: 3,
       tropes: ['Chosen One', 'Magic School', 'Frame Narrative'],
@@ -831,6 +847,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'The Priory of the Orange Tree',
+      slug: 'the-priory-of-the-orange-tree',
       author: 'Samantha Shannon',
       darkness: 3,
       tropes: ['Dragons', 'Female Protagonists', 'Political Intrigue'],
@@ -839,6 +856,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'The Rage of Dragons',
+      slug: 'the-rage-of-dragons',
       author: 'Evan Winter',
       darkness: 4,
       tropes: ['Revenge', 'Military Fantasy', 'Training Arc'],
@@ -847,6 +865,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'Gardens of the Moon',
+      slug: 'gardens-of-the-moon',
       author: 'Steven Erikson',
       darkness: 4,
       tropes: ['Military Fantasy', 'Gods & Mortals', 'Ensemble Cast'],
@@ -857,6 +876,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
   romantasy: [
     {
       title: 'A Court of Mist and Fury',
+      slug: 'a-court-of-mist-and-fury',
       author: 'Sarah J. Maas',
       darkness: 3,
       tropes: ['Slow Burn', 'Fae', 'Enemies to Lovers'],
@@ -865,6 +885,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'The Cruel Prince',
+      slug: 'the-cruel-prince',
       author: 'Holly Black',
       darkness: 3,
       tropes: ['Fae Court', 'Enemies to Lovers', 'Political Intrigue'],
@@ -873,6 +894,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'From Blood and Ash',
+      slug: 'from-blood-and-ash',
       author: 'Jennifer L. Armentrout',
       darkness: 3,
       tropes: ['Forbidden Love', 'Enemies to Lovers', 'Chosen One'],
@@ -881,6 +903,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'Divine Rivals',
+      slug: 'divine-rivals',
       author: 'Rebecca Ross',
       darkness: 2,
       tropes: ['Rivals to Lovers', 'War', 'Epistolary'],
@@ -889,6 +912,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'A Heart So Fierce and Broken',
+      slug: 'a-heart-so-fierce-and-broken',
       author: 'Brigid Kemmerer',
       darkness: 2,
       tropes: ['Fairy Tale Retelling', 'Slow Burn', 'Redemption'],
@@ -897,6 +921,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'Kingdom of the Wicked',
+      slug: 'kingdom-of-the-wicked',
       author: 'Kerri Maniscalco',
       darkness: 3,
       tropes: ['Demons', 'Revenge', 'Slow Burn'],
@@ -905,6 +930,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'Serpent & Dove',
+      slug: 'serpent-dove',
       author: 'Shelby Mahurin',
       darkness: 3,
       tropes: ['Forced Proximity', 'Enemies to Lovers', 'Witch Hunt'],
@@ -913,6 +939,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'The Bridge Kingdom',
+      slug: 'the-bridge-kingdom',
       author: 'Danielle L. Jensen',
       darkness: 2,
       tropes: ['Spy Romance', 'Enemies to Lovers', 'Political Marriage'],
@@ -923,6 +950,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
   dark: [
     {
       title: 'The Blade Itself',
+      slug: 'the-blade-itself',
       author: 'Joe Abercrombie',
       darkness: 4,
       tropes: ['Antihero', 'War', 'Moral Ambiguity'],
@@ -931,6 +959,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'The Poppy War',
+      slug: 'the-poppy-war',
       author: 'R.F. Kuang',
       darkness: 5,
       tropes: ['War', 'Trauma', 'Chosen One'],
@@ -939,6 +968,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'Nevernight',
+      slug: 'nevernight',
       author: 'Jay Kristoff',
       darkness: 4,
       tropes: ['Assassin', 'Magic School', 'Revenge'],
@@ -947,6 +977,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'The Gutter Prayer',
+      slug: 'the-gutter-prayer',
       author: 'Gareth Hanrahan',
       darkness: 4,
       tropes: ['Gods & Mortals', 'Thieves Guild', 'Body Horror'],
@@ -955,6 +986,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'A Little Hatred',
+      slug: 'a-little-hatred',
       author: 'Joe Abercrombie',
       darkness: 4,
       tropes: ['Industrial Revolution', 'Class Warfare', 'Antihero'],
@@ -963,6 +995,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'Prince of Thorns',
+      slug: 'prince-of-thorns',
       author: 'Mark Lawrence',
       darkness: 5,
       tropes: ['Antihero', 'Unreliable Narrator', 'Post-Apocalyptic'],
@@ -971,6 +1004,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'The Black Company',
+      slug: 'the-black-company',
       author: 'Glen Cook',
       darkness: 4,
       tropes: ['Military Fantasy', 'Morally Grey', 'Ensemble Cast'],
@@ -979,6 +1013,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'Low Town',
+      slug: 'low-town',
       author: 'Daniel Polansky',
       darkness: 4,
       tropes: ['Noir', 'Crime', 'Antihero'],
@@ -989,6 +1024,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
   grimdark: [
     {
       title: 'Best Served Cold',
+      slug: 'best-served-cold',
       author: 'Joe Abercrombie',
       darkness: 5,
       tropes: ['Revenge', 'Antihero', 'Betrayal'],
@@ -997,6 +1033,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'Prince of Thorns',
+      slug: 'prince-of-thorns',
       author: 'Mark Lawrence',
       darkness: 5,
       tropes: ['Antihero', 'Post-Apocalyptic', 'Unreliable Narrator'],
@@ -1005,6 +1042,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'The First Law',
+      slug: 'the-blade-itself',
       author: 'Joe Abercrombie',
       darkness: 4,
       tropes: ['Subverted Tropes', 'Antihero', 'Political Intrigue'],
@@ -1013,6 +1051,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'The Black Company',
+      slug: 'the-black-company',
       author: 'Glen Cook',
       darkness: 4,
       tropes: ['Military Fantasy', 'Morally Grey', 'Dark Lord'],
@@ -1021,6 +1060,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'The Gutter Prayer',
+      slug: 'the-gutter-prayer',
       author: 'Gareth Hanrahan',
       darkness: 4,
       tropes: ['Weird Fantasy', 'Gods & Mortals', 'Urban'],
@@ -1029,6 +1069,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'Gardens of the Moon',
+      slug: 'gardens-of-the-moon',
       author: 'Steven Erikson',
       darkness: 5,
       tropes: ['Military Fantasy', 'Gods & Mortals', 'Ensemble Cast'],
@@ -1037,6 +1078,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'King of Thorns',
+      slug: 'king-of-thorns',
       author: 'Mark Lawrence',
       darkness: 5,
       tropes: ['Antihero', 'Memory', 'War'],
@@ -1045,6 +1087,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'The Heroes',
+      slug: 'the-heroes',
       author: 'Joe Abercrombie',
       darkness: 4,
       tropes: ['Military Fantasy', 'War', 'Multiple POVs'],
@@ -1055,6 +1098,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
   urban: [
     {
       title: 'Storm Front',
+      slug: 'storm-front',
       author: 'Jim Butcher',
       darkness: 3,
       tropes: ['Detective', 'Magic System', 'Urban Setting'],
@@ -1063,6 +1107,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'Rivers of London',
+      slug: 'midnight-riot',
       author: 'Ben Aaronovitch',
       darkness: 2,
       tropes: ['Detective', 'Magic in Modern World', 'Humor'],
@@ -1071,6 +1116,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'American Gods',
+      slug: 'american-gods',
       author: 'Neil Gaiman',
       darkness: 3,
       tropes: ['Gods & Mortals', 'Road Trip', 'Modern Mythology'],
@@ -1079,6 +1125,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'Neverwhere',
+      slug: 'neverwhere',
       author: 'Neil Gaiman',
       darkness: 3,
       tropes: ['Hidden World', 'Ordinary Person in Fantasy', 'London'],
@@ -1087,6 +1134,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'The City We Became',
+      slug: 'the-city-we-became',
       author: 'N.K. Jemisin',
       darkness: 3,
       tropes: ['City as Character', 'Cosmic Horror', 'Found Family'],
@@ -1095,6 +1143,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'Good Omens',
+      slug: 'good-omens',
       author: 'Terry Pratchett & Neil Gaiman',
       darkness: 1,
       tropes: ['Buddy Comedy', 'Apocalypse', 'Satire'],
@@ -1102,6 +1151,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'Witch King',
+      slug: 'witch-king',
       author: 'Martha Wells',
       darkness: 3,
       tropes: ['Demon Protagonist', 'Political Intrigue', 'Non-linear'],
@@ -1110,6 +1160,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'A Psalm for the Wild-Built',
+      slug: 'a-psalm-for-the-wild-built',
       author: 'Becky Chambers',
       darkness: 1,
       tropes: ['Cozy', 'Robots', 'Philosophy'],
@@ -1120,6 +1171,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
   historical: [
     {
       title: 'Jonathan Strange & Mr Norrell',
+      slug: 'jonathan-strange-mr-norrell',
       author: 'Susanna Clarke',
       darkness: 2,
       tropes: ['Magic in History', 'Rival Magicians', 'Fae'],
@@ -1128,6 +1180,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'The Bear and the Nightingale',
+      slug: 'the-bear-and-the-nightingale',
       author: 'Katherine Arden',
       darkness: 2,
       tropes: ['Folklore', 'Spirits', 'Coming of Age'],
@@ -1136,6 +1189,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'Circe',
+      slug: 'circe',
       author: 'Madeline Miller',
       darkness: 3,
       tropes: ['Mythology Retelling', 'Female Protagonist', 'Transformation'],
@@ -1144,6 +1198,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'Piranesi',
+      slug: 'piranesi',
       author: 'Susanna Clarke',
       darkness: 2,
       tropes: ['Mystery', 'Unreliable Narrator', 'Strange Worlds'],
@@ -1152,6 +1207,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'Spinning Silver',
+      slug: 'spinning-silver',
       author: 'Naomi Novik',
       darkness: 3,
       tropes: ['Fairy Tale Retelling', 'Female Protagonist', 'Fae'],
@@ -1160,6 +1216,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'The Invisible Life of Addie LaRue',
+      slug: 'the-invisible-life-of-addie-larue',
       author: 'V.E. Schwab',
       darkness: 2,
       tropes: ['Immortality', 'Bargain with Devil', 'Memory'],
@@ -1167,15 +1224,17 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
         "300 years forgotten by everyone she meets — Schwab's most emotionally complete novel.",
     },
     {
-      title: 'The Essex Serpent',
-      author: 'Sarah Perry',
-      darkness: 2,
-      tropes: ['Gothic', 'Folklore', 'Victorian'],
+      title: 'Mexican Gothic',
+      author: 'Silvia Moreno-Garcia',
+      darkness: 3,
+      tropes: ['Gothic', 'Horror', 'Family Secrets'],
       blurb:
-        'Victorian naturalist investigates a sea creature rumour in a marsh village. Genuinely literary.',
+        "A crumbling mansion, a sickly cousin, and a family with something buried in the walls. Moreno-Garcia's creepiest book.",
+      slug: 'mexican-gothic',
     },
     {
       title: 'Uprooted',
+      slug: 'uprooted',
       author: 'Naomi Novik',
       darkness: 3,
       tropes: ['Fairy Tale Retelling', 'Magic System', 'Unlikely Heroes'],
@@ -1186,6 +1245,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
   academia: [
     {
       title: 'The Name of the Wind',
+      slug: 'the-name-of-the-wind',
       author: 'Patrick Rothfuss',
       darkness: 3,
       tropes: ['Magic Academy', 'Coming of Age', 'Underdog'],
@@ -1194,6 +1254,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'Nevernight',
+      slug: 'nevernight',
       author: 'Jay Kristoff',
       darkness: 4,
       tropes: ['Assassin', 'Magic Academy', 'Revenge'],
@@ -1202,6 +1263,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'An Ember in the Ashes',
+      slug: 'an-ember-in-the-ashes',
       author: 'Sabaa Tahir',
       darkness: 4,
       tropes: ['Military Academy', 'Chosen One', 'Dual POV'],
@@ -1210,6 +1272,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'Ninth House',
+      slug: 'ninth-house',
       author: 'Leigh Bardugo',
       darkness: 4,
       tropes: ['Secret Society', 'Occult', 'Female Protagonist'],
@@ -1218,6 +1281,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'The Magicians',
+      slug: 'the-magicians',
       author: 'Lev Grossman',
       darkness: 3,
       tropes: ['Magic Academy', 'Deconstruction', 'Portal Fantasy'],
@@ -1226,6 +1290,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'Shadow and Bone',
+      slug: 'shadow-and-bone',
       author: 'Leigh Bardugo',
       darkness: 2,
       tropes: ['Chosen One', 'Military', 'Romance'],
@@ -1234,6 +1299,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'A Deadly Education',
+      slug: 'a-deadly-education',
       author: 'Naomi Novik',
       darkness: 3,
       tropes: ['Magic Academy', 'Survival', 'Sarcastic Protagonist'],
@@ -1242,6 +1308,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'Legendborn',
+      slug: 'legendborn',
       author: 'Tracy Deonn',
       darkness: 3,
       tropes: ['Arthurian Legend', 'Secret Society', 'Legacy Magic'],
@@ -1252,6 +1319,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
   mythology: [
     {
       title: 'Circe',
+      slug: 'circe',
       author: 'Madeline Miller',
       darkness: 3,
       tropes: ['Mythology Retelling', 'Female Protagonist', 'Transformation'],
@@ -1260,6 +1328,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'The Song of Achilles',
+      slug: 'the-song-of-achilles',
       author: 'Madeline Miller',
       darkness: 3,
       tropes: ['Greek Mythology', 'Romance', 'War'],
@@ -1268,6 +1337,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'A Thousand Ships',
+      slug: 'a-thousand-ships',
       author: 'Natalie Haynes',
       darkness: 4,
       tropes: ['Greek Mythology', 'Multiple POV', 'War'],
@@ -1276,6 +1346,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'Norse Mythology',
+      slug: 'norse-mythology',
       author: 'Neil Gaiman',
       darkness: 2,
       tropes: ['Norse Mythology', 'Retelling', 'Short Stories'],
@@ -1284,6 +1355,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'Ariadne',
+      slug: 'ariadne',
       author: 'Jennifer Saint',
       darkness: 3,
       tropes: ['Greek Mythology', 'Female Protagonist', 'Betrayal'],
@@ -1292,6 +1364,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: "The Witch's Heart",
+      slug: 'the-witchs-heart',
       author: 'Genevieve Gornichec',
       darkness: 2,
       tropes: ['Norse Mythology', 'Witch', 'Prophecy'],
@@ -1300,6 +1373,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'American Gods',
+      slug: 'american-gods',
       author: 'Neil Gaiman',
       darkness: 3,
       tropes: ['Gods Among Us', 'Road Trip', 'Modern Mythology'],
@@ -1308,6 +1382,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'Daughter of the Moon Goddess',
+      slug: 'daughter-of-the-moon-goddess',
       author: 'Sue Lynn Tan',
       darkness: 2,
       tropes: ['Chinese Mythology', 'Quest', 'Family'],
@@ -1318,6 +1393,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
   cozy: [
     {
       title: 'Legends & Lattes',
+      slug: 'legends-and-lattes',
       author: 'Travis Baldree',
       darkness: 1,
       tropes: ['Slice of Life', 'Found Family', 'Slow-burn Romance'],
@@ -1326,6 +1402,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'The House in the Cerulean Sea',
+      slug: 'the-house-in-the-cerulean-sea',
       author: 'TJ Klune',
       darkness: 1,
       tropes: ['Found Family', 'Romance', 'Magical Creatures'],
@@ -1334,6 +1411,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'A Psalm for the Wild-Built',
+      slug: 'a-psalm-for-the-wild-built',
       author: 'Becky Chambers',
       darkness: 1,
       tropes: ['Solarpunk', 'Philosophical', 'Road Trip'],
@@ -1342,6 +1420,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'The Goblin Emperor',
+      slug: 'the-goblin-emperor',
       author: 'Katherine Addison',
       darkness: 1,
       tropes: ['Underdog', 'Political Intrigue', 'Found Family'],
@@ -1350,6 +1429,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: "Howl's Moving Castle",
+      slug: 'howls-moving-castle',
       author: 'Diana Wynne Jones',
       darkness: 1,
       tropes: ['Witch', 'Curse', 'Slow-burn Romance'],
@@ -1358,6 +1438,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'Nettle and Bone',
+      slug: 'nettle-bone',
       author: 'T. Kingfisher',
       darkness: 2,
       tropes: ['Quest', 'Found Family', 'Dark Fairy Tale'],
@@ -1366,6 +1447,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: "Emily Wilde's Encyclopaedia of Faeries",
+      slug: 'emily-wildes-encyclopaedia-of-faeries',
       author: 'Heather Fawcett',
       darkness: 1,
       tropes: ['Academia', 'Fae', 'Slow-burn Romance'],
@@ -1374,6 +1456,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'Monk and Robot',
+      slug: 'monk-and-robot',
       author: 'Becky Chambers',
       darkness: 1,
       tropes: ['Solarpunk', 'Robot', 'Found Purpose'],
@@ -1384,6 +1467,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
   litrpg: [
     {
       title: 'Dungeon Crawler Carl',
+      slug: 'dungeon-crawler-carl',
       author: 'Matt Dinniman',
       darkness: 4,
       tropes: ['Dungeon Crawl', 'Game System', 'Dark Humor'],
@@ -1392,6 +1476,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'Cradle',
+      slug: 'unsouled',
       author: 'Will Wight',
       darkness: 3,
       tropes: ['Cultivation', 'Progression', 'Power System'],
@@ -1400,6 +1485,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'He Who Fights With Monsters',
+      slug: 'he-who-fights-monsters',
       author: 'Jason Cheyne',
       darkness: 3,
       tropes: ['Isekai', 'Game System', 'Overpowered Protagonist'],
@@ -1408,6 +1494,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'Mother of Learning',
+      slug: 'mother-of-learning-arc-1',
       author: 'Domagoj Kurmaic',
       darkness: 2,
       tropes: ['Time Loop', 'Magic Academy', 'Progression'],
@@ -1416,6 +1503,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'Beware of Chicken',
+      slug: 'beware-of-chicken',
       author: 'Casualfarmer',
       darkness: 1,
       tropes: ['Cultivation', 'Slice of Life', 'Farming'],
@@ -1423,23 +1511,26 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
         'A cultivator who decides farming is better than fighting. Peaceful, oddly moving, and very funny.',
     },
     {
-      title: 'Defiance of the Fall',
-      author: 'TheFirstDefier',
+      title: 'The Perfect Run',
+      author: 'Sarah Lin',
       darkness: 3,
-      tropes: ['System Apocalypse', 'Progression', 'Game System'],
+      tropes: ['Time Loop', 'Heist', 'Progression'],
       blurb:
-        'System apocalypse with a protagonist who earns every power spike through actual sacrifice.',
+        'A thief stuck in a time loop inside a dungeon-city, perfecting one impossible heist attempt at a time.',
+      slug: 'the-perfect-run',
     },
     {
-      title: 'The Wandering Inn',
-      author: 'pirateaba',
+      title: 'Iron Prince',
+      author: 'Bryce O\'Connor',
       darkness: 3,
-      tropes: ['Isekai', 'Slice of Life', 'Game System'],
+      tropes: ['Academy', 'Progression', 'Underdog'],
       blurb:
-        'An innkeeper in a fantasy world — 12 million words and still the most ambitious web serial ever attempted.',
+        'A failing noble heir with no magic talent grinds his way up at a academy built to weed out exactly people like him.',
+      slug: 'iron-prince',
     },
     {
       title: 'Mark of the Fool',
+      slug: 'mark-of-the-fool',
       author: 'UnstoppableSloth',
       darkness: 2,
       tropes: ['Magic Academy', 'Underdog', 'Progression'],
@@ -1450,6 +1541,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
   swords: [
     {
       title: 'The Lies of Locke Lamora',
+      slug: 'the-lies-of-locke-lamora',
       author: 'Scott Lynch',
       darkness: 4,
       tropes: ['Heist', 'Found Family', 'Con Artist'],
@@ -1458,6 +1550,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'The Blade Itself',
+      slug: 'the-blade-itself',
       author: 'Joe Abercrombie',
       darkness: 4,
       tropes: ['Antihero', 'Political Intrigue', 'War'],
@@ -1466,6 +1559,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'Kings of the Wyld',
+      slug: 'kings-of-the-wyld',
       author: 'Nicholas Eames',
       darkness: 3,
       tropes: ['Band of Heroes', 'Quest', 'Nostalgia'],
@@ -1474,6 +1568,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'The Black Company',
+      slug: 'the-black-company',
       author: 'Glen Cook',
       darkness: 4,
       tropes: ['Mercenary', 'War', 'Antihero'],
@@ -1482,6 +1577,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'Conan the Barbarian',
+      slug: 'the-coming-of-conan-the-cimmerian',
       author: 'Robert E. Howard',
       darkness: 3,
       tropes: ['Barbarian Hero', 'Adventure', 'Ancient Evil'],
@@ -1490,6 +1586,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'The Blacktongue Thief',
+      slug: 'the-blacktongue-thief',
       author: 'Christopher Buehlman',
       darkness: 4,
       tropes: ['Thief', 'Dark Humor', 'Quest'],
@@ -1498,6 +1595,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'Elric of Melniboné',
+      slug: 'elric-of-melnibon',
       author: 'Michael Moorcock',
       darkness: 4,
       tropes: ['Antihero', 'Cursed Weapon', 'Tragic Hero'],
@@ -1506,6 +1604,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'The Tainted Cup',
+      slug: 'the-tainted-cup',
       author: 'Robert Jackson Bennett',
       darkness: 3,
       tropes: ['Mystery', 'Military', 'Monster Hunting'],
@@ -1516,6 +1615,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
   'science-fantasy': [
     {
       title: 'Dune',
+      slug: 'dune',
       author: 'Frank Herbert',
       darkness: 3,
       tropes: ['Chosen One', 'Political Intrigue', 'Religion'],
@@ -1524,6 +1624,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'Red Rising',
+      slug: 'red-rising',
       author: 'Pierce Brown',
       darkness: 4,
       tropes: ['Rebellion', 'Underdog', 'Gladiatorial Combat'],
@@ -1532,6 +1633,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'Gideon the Ninth',
+      slug: 'gideon-the-ninth',
       author: 'Tamsyn Muir',
       darkness: 4,
       tropes: ['Necromancer', 'Found Family', 'Mystery'],
@@ -1540,6 +1642,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'A Wizard of Earthsea',
+      slug: 'a-wizard-of-earthsea',
       author: 'Ursula K. Le Guin',
       darkness: 2,
       tropes: ['Coming of Age', 'Magic System', 'Shadow Self'],
@@ -1548,6 +1651,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'Piranesi',
+      slug: 'piranesi',
       author: 'Susanna Clarke',
       darkness: 2,
       tropes: ['Mystery', 'Unreliable Narrator', 'Magical World'],
@@ -1556,6 +1660,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'The Book of the New Sun',
+      slug: 'the-shadow-of-the-torturer',
       author: 'Gene Wolfe',
       darkness: 3,
       tropes: ['Dying Earth', 'Unreliable Narrator', 'Far Future'],
@@ -1564,6 +1669,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'This Is How You Lose the Time War',
+      slug: 'this-is-how-you-lose-the-time-war',
       author: 'Amal El-Mohtar & Max Gladstone',
       darkness: 2,
       tropes: ['Time Travel', 'Enemies to Lovers', 'Epistolary'],
@@ -1572,6 +1678,7 @@ const bookOfWeekPools: Record<string, BookOfWeekEntry[]> = {
     },
     {
       title: 'A Memory Called Empire',
+      slug: 'a-memory-called-empire',
       author: 'Arkady Martine',
       darkness: 2,
       tropes: ['Political Intrigue', 'Memory Magic', 'Space Opera'],
@@ -1595,14 +1702,14 @@ const getWeekNumber = () => {
   return Math.floor(monday.getTime() / (7 * 24 * 60 * 60 * 1000));
 };
 
-const booksLike: Array<{ slug: string; title: string; dbTitle?: string }> = [
+const booksLike: Array<{ slug: string; title: string; dbTitle?: string; dbSlug?: string }> = [
   { slug: 'circe', title: 'Circe' },
   { slug: 'the-fifth-season', title: 'The Fifth Season' },
   { slug: 'kingdom-of-the-wicked', title: 'Kingdom of the Wicked' },
-  { slug: 'ethrone-of-glass', title: 'Throne of Glass' },
+  { slug: 'throne-of-glass', title: 'Throne of Glass' },
   { slug: 'the-sword-of-kaigen', title: 'The Sword of Kaigen' },
   { slug: 'shadow-and-bone', title: 'Shadow and Bone' },
-  { slug: 'the-wheel-of-time', title: 'The Eye of the World' },
+  { slug: 'the-wheel-of-time', title: 'The Eye of the World', dbSlug: 'the-eye-of-the-world' },
   { slug: 'the-bridge-kingdom', title: 'The Bridge Kingdom' },
   { slug: 'legends-and-lattes', title: 'Legends & Lattes' },
   {
@@ -1617,7 +1724,7 @@ interface BookItem {
   title: string;
   cover_url?: string | null;
   slug?: string | null;
-  goodreads_rating?: number | null;
+  avg_rating?: number | null;
   publication_year?: number | null;
   subgenres?: string[] | null;
 }
@@ -1712,7 +1819,7 @@ export default function CategoryGrid({
 
   // Top Rated — API already returns sorted by rating_desc
   const topRated = allBooks
-    .filter((b) => b.goodreads_rating && b.goodreads_rating >= 4)
+    .filter((b) => b.avg_rating && b.avg_rating >= 4)
     .slice(0, 14);
 
   const selectedCat = categories.find((c) => c.slug === selectedCategory);
@@ -1843,8 +1950,8 @@ export default function CategoryGrid({
             </span>
           </div>
           {(() => {
-            const slug = getSlug(bowEntry.title);
-            const cover = getCoverSrc(bowEntry.title);
+            const slug = bowEntry.slug;
+            const cover = getCoverSrc(bowEntry.title, bowEntry.slug);
             const q = encodeURIComponent(
               `${bowEntry.title} ${bowEntry.author}`,
             );
@@ -2023,7 +2130,7 @@ export default function CategoryGrid({
                 <div className="w-17">
                   <div className="w-17 h-25.5 rounded-lg overflow-hidden bg-rose-100 shadow-sm hover:shadow-md transition-shadow">
                     <img
-                      src={getCoverSrc(b.dbTitle ?? b.title)}
+                      src={getCoverSrc(b.dbTitle ?? b.title, b.dbSlug ?? b.slug)}
                       alt={b.title}
                       className="w-full h-full object-cover"
                       onError={(e) => {

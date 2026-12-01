@@ -58,7 +58,9 @@ type Vial = {
 };
 
 // Sourced from src/data/tropes.ts — 69 canonical public tropes, sorted A–Z
-const TROPES = PUBLIC_TROPES.map((t) => t.name).sort((a, b) => a.localeCompare(b));
+const TROPES = PUBLIC_TROPES.map((t) => t.name).sort((a, b) =>
+  a.localeCompare(b),
+);
 
 const VIALS: Vial[] = [
   // Top row
@@ -556,50 +558,90 @@ const VIALS: Vial[] = [
 ];
 
 const CREATURE_OPTIONS: { value: string; label: string; filters: Filters }[] = [
-  { value: '',            label: 'Any creature / race',  filters: {} },
-  { value: 'angel',       label: '👼 Angels',            filters: { creatures: ['angel'] } },
-  { value: 'beastfolk',   label: '🦁 Beastfolk',         filters: { creatures: ['beastfolk'] } },
-  { value: 'catfolk',     label: '🐱 Catfolk',           filters: { creatures: ['catfolk'] } },
-  { value: 'centaur',     label: '🐴 Centaurs',          filters: { creatures: ['centaur'] } },
-  { value: 'demon',       label: '😈 Demons',            filters: { creatures: ['demon'] } },
-  { value: 'devil',       label: '👿 Devils',            filters: { creatures: ['devil'] } },
-  { value: 'dragonkin',   label: '🦎 Dragonkin',         filters: { creatures: ['dragonkin'] } },
-  { value: 'dragon',      label: '🐉 Dragons',           filters: { creatures: ['dragon'] } },
-  { value: 'dryad',       label: '🌳 Dryads',            filters: { creatures: ['dryad'] } },
-  { value: 'dwarf',       label: '⛏️ Dwarves',           filters: { creatures: ['dwarf'] } },
-  { value: 'elf',         label: '🧝 Elves',             filters: { creatures: ['elf'] } },
-  { value: 'fae',         label: '🧚 Fae',               filters: { creatures: ['fae'] } },
-  { value: 'giant',       label: '🗿 Giants',             filters: { creatures: ['giant'] } },
-  { value: 'ghost',       label: '👻 Ghosts',            filters: { creatures: ['ghost'] } },
-  { value: 'goblin',      label: '👺 Goblins',           filters: { creatures: ['goblin'] } },
-  { value: 'halfling',    label: '🦶 Halflings',          filters: { creatures: ['halfling'] } },
-  { value: 'lich',        label: '💀 Liches',            filters: { creatures: ['lich'] } },
-  { value: 'mermaid',     label: '🧜 Mermaids',          filters: { creatures: ['mermaid'] } },
-  { value: 'minotaur',    label: '🐂 Minotaurs',         filters: { creatures: ['minotaur'] } },
-  { value: 'nymph',       label: '🌊 Nymphs',            filters: { creatures: ['nymph'] } },
-  { value: 'ogre',        label: '🦴 Ogres',             filters: { creatures: ['ogre'] } },
-  { value: 'orc',         label: '🪓 Orcs',              filters: { creatures: ['orc'] } },
-  { value: 'satyr',       label: '🐐 Satyrs',            filters: { creatures: ['satyr'] } },
-  { value: 'shapeshifter',label: '🦊 Shapeshifters',     filters: { creatures: ['shapeshifter'] } },
-  { value: 'troll',       label: '👹 Trolls',            filters: { creatures: ['troll'] } },
-  { value: 'vampire',     label: '🧛 Vampires',          filters: { creatures: ['vampire'] } },
-  { value: 'werewolf',    label: '🐺 Werewolves',        filters: { creatures: ['werewolf'] } },
-  { value: 'zombie',      label: '🧟 Zombies',           filters: { creatures: ['zombie'] } },
+  { value: '', label: 'Any creature / race', filters: {} },
+  { value: 'angel', label: '👼 Angels', filters: { creatures: ['angel'] } },
+  {
+    value: 'beastfolk',
+    label: '🦁 Beastfolk',
+    filters: { creatures: ['beastfolk'] },
+  },
+  {
+    value: 'catfolk',
+    label: '🐱 Catfolk',
+    filters: { creatures: ['catfolk'] },
+  },
+  {
+    value: 'centaur',
+    label: '🐴 Centaurs',
+    filters: { creatures: ['centaur'] },
+  },
+  { value: 'demon', label: '😈 Demons', filters: { creatures: ['demon'] } },
+  { value: 'devil', label: '👿 Devils', filters: { creatures: ['devil'] } },
+  {
+    value: 'dragonkin',
+    label: '🦎 Dragonkin',
+    filters: { creatures: ['dragonkin'] },
+  },
+  { value: 'dragon', label: '🐉 Dragons', filters: { creatures: ['dragon'] } },
+  { value: 'dryad', label: '🌳 Dryads', filters: { creatures: ['dryad'] } },
+  { value: 'dwarf', label: '⛏️ Dwarves', filters: { creatures: ['dwarf'] } },
+  { value: 'elf', label: '🧝 Elves', filters: { creatures: ['elf'] } },
+  { value: 'fae', label: '🧚 Fae', filters: { creatures: ['fae'] } },
+  { value: 'giant', label: '🗿 Giants', filters: { creatures: ['giant'] } },
+  { value: 'ghost', label: '👻 Ghosts', filters: { creatures: ['ghost'] } },
+  { value: 'goblin', label: '👺 Goblins', filters: { creatures: ['goblin'] } },
+  {
+    value: 'halfling',
+    label: '🦶 Halflings',
+    filters: { creatures: ['halfling'] },
+  },
+  { value: 'lich', label: '💀 Liches', filters: { creatures: ['lich'] } },
+  {
+    value: 'mermaid',
+    label: '🧜 Mermaids',
+    filters: { creatures: ['mermaid'] },
+  },
+  {
+    value: 'minotaur',
+    label: '🐂 Minotaurs',
+    filters: { creatures: ['minotaur'] },
+  },
+  { value: 'nymph', label: '🌊 Nymphs', filters: { creatures: ['nymph'] } },
+  { value: 'ogre', label: '🦴 Ogres', filters: { creatures: ['ogre'] } },
+  { value: 'orc', label: '🪓 Orcs', filters: { creatures: ['orc'] } },
+  { value: 'satyr', label: '🐐 Satyrs', filters: { creatures: ['satyr'] } },
+  {
+    value: 'shapeshifter',
+    label: '🦊 Shapeshifters',
+    filters: { creatures: ['shapeshifter'] },
+  },
+  { value: 'troll', label: '👹 Trolls', filters: { creatures: ['troll'] } },
+  {
+    value: 'vampire',
+    label: '🧛 Vampires',
+    filters: { creatures: ['vampire'] },
+  },
+  {
+    value: 'werewolf',
+    label: '🐺 Werewolves',
+    filters: { creatures: ['werewolf'] },
+  },
+  { value: 'zombie', label: '🧟 Zombies', filters: { creatures: ['zombie'] } },
 ];
 
 const CONTENT_WARNINGS = [
-  { id: 'sexual-content',        label: 'Sexual content',        icon: '🔞' },
-  { id: 'graphic-violence',      label: 'Graphic violence',      icon: '🩸' },
-  { id: 'child-death',           label: 'Child death',           icon: '💔' },
-  { id: 'animal-death',          label: 'Animal death',          icon: '🐾' },
-  { id: 'abuse',                 label: 'Abuse / manipulation',  icon: '⚠️' },
-  { id: 'sexual-assault',        label: 'Sexual assault',        icon: '🚫' },
-  { id: 'torture',               label: 'Torture',               icon: '🔪' },
-  { id: 'suicide',               label: 'Suicide / self-harm',   icon: '🌊' },
-  { id: 'addiction',             label: 'Addiction',             icon: '💊' },
-  { id: 'war',                   label: 'War / genocide',        icon: '⚔️' },
-  { id: 'slavery',               label: 'Slavery',               icon: '⛓️' },
-  { id: 'psychological-trauma',  label: 'Psychological trauma',  icon: '🧠' },
+  { id: 'sexual-content', label: 'Sexual content', icon: '🔞' },
+  { id: 'graphic-violence', label: 'Graphic violence', icon: '🩸' },
+  { id: 'child-death', label: 'Child death', icon: '💔' },
+  { id: 'animal-death', label: 'Animal death', icon: '🐾' },
+  { id: 'abuse', label: 'Abuse / manipulation', icon: '⚠️' },
+  { id: 'sexual-assault', label: 'Sexual assault', icon: '🚫' },
+  { id: 'torture', label: 'Torture', icon: '🔪' },
+  { id: 'suicide', label: 'Suicide / self-harm', icon: '🌊' },
+  { id: 'addiction', label: 'Addiction', icon: '💊' },
+  { id: 'war', label: 'War / genocide', icon: '⚔️' },
+  { id: 'slavery', label: 'Slavery', icon: '⛓️' },
+  { id: 'psychological-trauma', label: 'Psychological trauma', icon: '🧠' },
 ];
 
 const DARKNESS_LEVELS = [
@@ -646,11 +688,36 @@ const DARKNESS_LEVELS = [
 ];
 
 const HEAT_LEVELS = [
-  { value: 'Sweet Romance',     flames: '🔥',           label: 'Sweet / Clean',     desc: 'Kisses only; focus on emotional connection' },
-  { value: 'Closed Door',       flames: '🔥🔥',         label: 'Fade to Black',     desc: 'Tension is there, but we leave before the clothes do' },
-  { value: 'Open Door',         flames: '🔥🔥🔥',       label: 'Open Door',         desc: "Explicit scenes, but they don't dominate" },
-  { value: 'Explicit',          flames: '🔥🔥🔥🔥',     label: 'Explicit / Spicy',  desc: 'Graphic detail and high frequency' },
-  { value: 'Fiery',             flames: '🔥🔥🔥🔥🔥',   label: 'Fiery / Primal',    desc: 'Extreme heat, often including kink' },
+  {
+    value: 'Sweet Romance',
+    flames: '🔥',
+    label: 'Sweet / Clean',
+    desc: 'Kisses only; focus on emotional connection',
+  },
+  {
+    value: 'Closed Door',
+    flames: '🔥🔥',
+    label: 'Fade to Black',
+    desc: 'Tension is there, but we leave before the clothes do',
+  },
+  {
+    value: 'Open Door',
+    flames: '🔥🔥🔥',
+    label: 'Open Door',
+    desc: "Explicit scenes, but they don't dominate",
+  },
+  {
+    value: 'Explicit',
+    flames: '🔥🔥🔥🔥',
+    label: 'Explicit / Spicy',
+    desc: 'Graphic detail and high frequency',
+  },
+  {
+    value: 'Fiery',
+    flames: '🔥🔥🔥🔥🔥',
+    label: 'Fiery / Primal',
+    desc: 'Extreme heat, often including kink',
+  },
 ];
 
 const CATEGORY_OPTIONS: {
@@ -659,18 +726,66 @@ const CATEGORY_OPTIONS: {
   subgenres: string[];
 }[] = [
   { value: '', label: 'Any category', subgenres: [] },
-  { value: 'epic',             label: '⚔️ Epic & High Fantasy',   subgenres: ['Epic Fantasy', 'High Fantasy'] },
-  { value: 'romantasy',        label: '🌹 Romantasy',              subgenres: ['Romantic Fantasy'] },
-  { value: 'swords',           label: '🗡️ Sword & Sorcery',       subgenres: ['Sword & Sorcery'] },
-  { value: 'dark',             label: '🌑 Dark Fantasy',           subgenres: ['Dark Fantasy', 'Horror Fantasy'] },
-  { value: 'urban',            label: '🌆 Urban / Contemporary',   subgenres: ['Urban Fantasy', 'Contemporary Fantasy'] },
-  { value: 'grimdark',         label: '💀 Grimdark',               subgenres: ['Grimdark', 'War Fantasy'] },
-  { value: 'historical',       label: '📜 Historical Fantasy',     subgenres: ['Historical Fantasy'] },
-  { value: 'academy',          label: '🎓 Academy Fantasy',        subgenres: ['Academy Fantasy'] },
-  { value: 'mythology',        label: '🏺 Mythic / Folklore',      subgenres: ['Mythic Fantasy', 'Folklore Fantasy'] },
-  { value: 'cozy',             label: '☕ Cozy Fantasy',           subgenres: ['Cozy Fantasy', 'Humorous Fantasy'] },
-  { value: 'litrpg',           label: '🎮 LitRPG / Progression',   subgenres: ['LitRPG', 'Progression Fantasy'] },
-  { value: 'science-fantasy',  label: '🔭 Science Fantasy',        subgenres: ['Science Fantasy', 'Steampunk Fantasy'] },
+  {
+    value: 'epic',
+    label: '⚔️ Epic & High Fantasy',
+    subgenres: ['Epic Fantasy', 'High Fantasy'],
+  },
+  {
+    value: 'romantasy',
+    label: '🌹 Romantasy',
+    subgenres: ['Romantic Fantasy'],
+  },
+  {
+    value: 'swords',
+    label: '🗡️ Sword & Sorcery',
+    subgenres: ['Sword & Sorcery'],
+  },
+  {
+    value: 'dark',
+    label: '🌑 Dark Fantasy',
+    subgenres: ['Dark Fantasy', 'Horror Fantasy'],
+  },
+  {
+    value: 'urban',
+    label: '🌆 Urban / Contemporary',
+    subgenres: ['Urban Fantasy', 'Contemporary Fantasy'],
+  },
+  {
+    value: 'grimdark',
+    label: '💀 Grimdark',
+    subgenres: ['Grimdark', 'War Fantasy'],
+  },
+  {
+    value: 'historical',
+    label: '📜 Historical Fantasy',
+    subgenres: ['Historical Fantasy'],
+  },
+  {
+    value: 'academy',
+    label: '🎓 Academy Fantasy',
+    subgenres: ['Academy Fantasy'],
+  },
+  {
+    value: 'mythology',
+    label: '🏺 Mythic / Folklore',
+    subgenres: ['Mythic Fantasy', 'Folklore Fantasy'],
+  },
+  {
+    value: 'cozy',
+    label: '☕ Cozy Fantasy',
+    subgenres: ['Cozy Fantasy', 'Humorous Fantasy'],
+  },
+  {
+    value: 'litrpg',
+    label: '🎮 LitRPG / Progression',
+    subgenres: ['LitRPG', 'Progression Fantasy'],
+  },
+  {
+    value: 'science-fantasy',
+    label: '🔭 Science Fantasy',
+    subgenres: ['Science Fantasy', 'Steampunk Fantasy'],
+  },
 ];
 
 const TOP = VIALS.slice(0, 4);
@@ -686,7 +801,9 @@ export default function AlchemyTable() {
   const [darknessLevel, setDarknessLevel] = useState(0);
   const [selectedCategory, setSelectedCategory] = useState('');
   const [excludedWarnings, setExcludedWarnings] = useState<string[]>([]);
-  const [seriesStatus, setSeriesStatus] = useState<'completed' | 'ongoing' | ''>('');
+  const [seriesStatus, setSeriesStatus] = useState<
+    'completed' | 'ongoing' | ''
+  >('');
   const [startersOnly, setStartersOnly] = useState(false);
   const [heatLevel, setHeatLevel] = useState('');
 
@@ -708,7 +825,8 @@ export default function AlchemyTable() {
     if (status === 'done' && resultsRef.current) {
       const isMobile = window.innerWidth < 1024;
       if (isMobile) {
-        const top = resultsRef.current.getBoundingClientRect().top + window.scrollY - 72;
+        const top =
+          resultsRef.current.getBoundingClientRect().top + window.scrollY - 72;
         window.scrollTo({ top, behavior: 'smooth' });
       }
     }
@@ -762,10 +880,13 @@ export default function AlchemyTable() {
       if (f.stakes) merged.stakes = f.stakes;
       if (f.pov_style) merged.pov_style = f.pov_style;
       if (f.pov_count) merged.pov_count = f.pov_count;
-      if (f.protagonist_gender) merged.protagonist_gender = f.protagonist_gender;
+      if (f.protagonist_gender)
+        merged.protagonist_gender = f.protagonist_gender;
       if (f.series_status) merged.series_status = f.series_status;
-      if (f.series_min_length !== undefined) merged.series_min_length = f.series_min_length;
-      if (f.series_max_length !== undefined) merged.series_max_length = f.series_max_length;
+      if (f.series_min_length !== undefined)
+        merged.series_min_length = f.series_min_length;
+      if (f.series_max_length !== undefined)
+        merged.series_max_length = f.series_max_length;
     }
 
     // Add selected tropes
@@ -778,7 +899,10 @@ export default function AlchemyTable() {
       (o) => o.value === selectedCreature,
     )?.filters;
     if (creatureFilter?.creatures?.length) {
-      merged.creatures = [...(merged.creatures || []), ...creatureFilter.creatures];
+      merged.creatures = [
+        ...(merged.creatures || []),
+        ...creatureFilter.creatures,
+      ];
     }
 
     // Add heat level filter
@@ -823,7 +947,8 @@ export default function AlchemyTable() {
     if (merged.stakes) params.set('stakes', merged.stakes);
     if (merged.pov_style) params.set('pov_style', merged.pov_style);
     if (merged.pov_count) params.set('pov_count', merged.pov_count);
-    if (merged.protagonist_gender) params.set('protagonist_gender', merged.protagonist_gender);
+    if (merged.protagonist_gender)
+      params.set('protagonist_gender', merged.protagonist_gender);
 
     excludedWarnings.forEach((w) => params.append('exclude_warning', w));
     const effectiveSeriesStatus = merged.series_status || seriesStatus;
@@ -897,7 +1022,11 @@ export default function AlchemyTable() {
       <div className="flex-1 flex flex-col justify-end">
         {status === 'idle' && (
           <div className="h-52 w-full rounded-xl flex items-center justify-center">
-            <img src="/grimplaceholder.png" alt="" className="h-full w-auto rounded-xl" />
+            <img
+              src="/grimplaceholder.png"
+              alt=""
+              className="h-full w-auto rounded-xl"
+            />
           </div>
         )}
         {status === 'loading' && (
@@ -937,7 +1066,10 @@ export default function AlchemyTable() {
                 </h3>
                 {currentBook.series && (
                   <p className="text-xs text-zinc-400 mt-0.5">
-                    ({currentBook.series}{currentBook.series_number != null && ` #${currentBook.series_number}`})
+                    ({currentBook.series}
+                    {currentBook.series_number != null &&
+                      ` #${currentBook.series_number}`}
+                    )
                   </p>
                 )}
                 {currentBook.authors?.length && (
@@ -947,19 +1079,33 @@ export default function AlchemyTable() {
                 )}
                 {currentBook.avg_rating && (
                   <p className="text-xs text-amber-600 mt-0.5">
-                    <Stars rating={currentBook.avg_rating} />  {currentBook.avg_rating.toFixed(2)}
+                    <Stars rating={currentBook.avg_rating} />{' '}
+                    {currentBook.avg_rating.toFixed(2)}
                   </p>
                 )}
-                {currentBook.darkness_level != null && currentBook.darkness_level >= 1 && (
-                  <p className="text-xs text-zinc-500 mt-0.5">
-                    {'🕯️'.repeat(currentBook.darkness_level)}{' '}
-                    {['', 'Lighthearted', 'Mild', 'Moderate', 'Dark', 'Brutal'][currentBook.darkness_level]}
-                  </p>
-                )}
+                {currentBook.darkness_level != null &&
+                  currentBook.darkness_level >= 1 && (
+                    <p className="text-xs text-zinc-500 mt-0.5">
+                      {'🕯️'.repeat(currentBook.darkness_level)}{' '}
+                      {
+                        [
+                          '',
+                          'Lighthearted',
+                          'Mild',
+                          'Moderate',
+                          'Dark',
+                          'Brutal',
+                        ][currentBook.darkness_level]
+                      }
+                    </p>
+                  )}
                 {currentBook.tropes && currentBook.tropes.length > 0 && (
                   <div className="flex flex-wrap gap-1 mt-1">
                     {currentBook.tropes.slice(0, 2).map((t) => (
-                      <span key={t} className="text-xs bg-purple-100 text-purple-800 px-2 py-0.5 rounded-full">
+                      <span
+                        key={t}
+                        className="text-xs bg-purple-100 text-purple-800 px-2 py-0.5 rounded-full"
+                      >
                         {t}
                       </span>
                     ))}
@@ -1038,14 +1184,15 @@ export default function AlchemyTable() {
     <div className="space-y-6 pb-24 lg:pb-0">
       {/* Creatures / Category / Series Status  |  Darkness Level  |  Heat Level */}
       <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 items-stretch">
-
         {/* Left column: 3 compact filters stacked */}
         <div className="flex flex-col gap-3 h-full">
           {/* Category */}
           <div className="bg-white/80 backdrop-blur rounded-xl border-2 border-violet-200 px-4 py-3 shadow-sm flex-1">
             <div className="flex items-center gap-2 mb-2">
               <span className="text-lg">📂</span>
-              <h3 className="font-semibold text-violet-900 text-sm">Category</h3>
+              <h3 className="font-semibold text-violet-900 text-sm">
+                Category
+              </h3>
             </div>
             <select
               value={selectedCategory}
@@ -1053,7 +1200,9 @@ export default function AlchemyTable() {
               className="w-full px-3 py-2 rounded-lg border border-violet-200 bg-violet-50 text-sm text-zinc-700 focus:outline-none focus:ring-2 focus:ring-violet-300"
             >
               {CATEGORY_OPTIONS.map((opt) => (
-                <option key={opt.value} value={opt.value}>{opt.label}</option>
+                <option key={opt.value} value={opt.value}>
+                  {opt.label}
+                </option>
               ))}
             </select>
           </div>
@@ -1062,7 +1211,9 @@ export default function AlchemyTable() {
           <div className="bg-white/80 backdrop-blur rounded-xl border-2 border-sky-200 px-4 py-3 shadow-sm flex-1">
             <div className="flex items-center gap-2 mb-2">
               <span className="text-lg">🐉</span>
-              <h3 className="font-semibold text-sky-900 text-sm">Creatures & Races</h3>
+              <h3 className="font-semibold text-sky-900 text-sm">
+                Creatures & Races
+              </h3>
             </div>
             <select
               value={selectedCreature}
@@ -1070,7 +1221,9 @@ export default function AlchemyTable() {
               className="w-full px-3 py-2 rounded-lg border border-sky-200 bg-sky-50 text-sm text-zinc-700 focus:outline-none focus:ring-2 focus:ring-sky-300"
             >
               {CREATURE_OPTIONS.map((opt) => (
-                <option key={opt.value} value={opt.value}>{opt.label}</option>
+                <option key={opt.value} value={opt.value}>
+                  {opt.label}
+                </option>
               ))}
             </select>
           </div>
@@ -1079,13 +1232,17 @@ export default function AlchemyTable() {
           <div className="bg-white/80 backdrop-blur rounded-xl border-2 border-zinc-200 px-4 py-3 shadow-sm flex-1">
             <div className="flex items-center gap-2 mb-2">
               <span className="text-lg">📚</span>
-              <span className="text-sm font-semibold text-zinc-700">Series Status</span>
+              <span className="text-sm font-semibold text-zinc-700">
+                Series Status
+              </span>
             </div>
             <div className="flex gap-2">
               {(['completed', 'ongoing'] as const).map((val) => (
                 <button
                   key={val}
-                  onClick={() => setSeriesStatus(seriesStatus === val ? '' : val)}
+                  onClick={() =>
+                    setSeriesStatus(seriesStatus === val ? '' : val)
+                  }
                   className={`flex-1 py-1.5 rounded-lg text-xs font-medium transition-all ${
                     seriesStatus === val
                       ? 'bg-zinc-800 text-white'
@@ -1126,8 +1283,10 @@ export default function AlchemyTable() {
               >
                 <span className="shrink-0 leading-tight">{dl.candles}</span>
                 <span>
-                  <span className="font-semibold text-zinc-800">{dl.label}</span>
-                  <span className="text-zinc-500 ml-1">— {dl.desc}</span>
+                  <span className="font-semibold text-zinc-800">
+                    {dl.label}
+                  </span>
+                  <span className="text-zinc-500 ml-1">- {dl.desc}</span>
                 </span>
                 {darknessLevel === dl.level && (
                   <span className="ml-auto shrink-0">✓</span>
@@ -1147,7 +1306,9 @@ export default function AlchemyTable() {
             {HEAT_LEVELS.map((hl) => (
               <button
                 key={hl.value}
-                onClick={() => setHeatLevel(heatLevel === hl.value ? '' : hl.value)}
+                onClick={() =>
+                  setHeatLevel(heatLevel === hl.value ? '' : hl.value)
+                }
                 className={`w-full text-left px-3 py-2 rounded-lg text-xs transition-all flex items-start gap-2 ${
                   heatLevel === hl.value
                     ? 'bg-pink-50 ring-2 ring-inset ring-pink-400 font-medium'
@@ -1156,8 +1317,10 @@ export default function AlchemyTable() {
               >
                 <span className="shrink-0 leading-tight">{hl.flames}</span>
                 <span>
-                  <span className="font-semibold text-zinc-800">{hl.label}</span>
-                  <span className="text-zinc-500 ml-1">— {hl.desc}</span>
+                  <span className="font-semibold text-zinc-800">
+                    {hl.label}
+                  </span>
+                  <span className="text-zinc-500 ml-1">- {hl.desc}</span>
                 </span>
                 {heatLevel === hl.value && (
                   <span className="ml-auto shrink-0">✓</span>
@@ -1272,14 +1435,18 @@ export default function AlchemyTable() {
           <div className="rounded-2xl border-2 border-dashed border-amber-300 bg-white/70 backdrop-blur p-5 shadow-inner">
             {status === 'loading' && (
               <div className="h-32 flex items-center justify-center">
-                <span className="text-amber-500 text-sm animate-pulse">⚗️ Transmuting...</span>
+                <span className="text-amber-500 text-sm animate-pulse">
+                  ⚗️ Transmuting...
+                </span>
               </div>
             )}
             {status === 'done' && !currentBook && (
               <div className="h-32 flex items-center justify-center text-center">
                 <div>
                   <p className="text-amber-700 font-medium">No books match</p>
-                  <p className="text-amber-600 text-xs mt-1">Try different ingredients</p>
+                  <p className="text-amber-600 text-xs mt-1">
+                    Try different ingredients
+                  </p>
                 </div>
               </div>
             )}
@@ -1298,47 +1465,79 @@ export default function AlchemyTable() {
                     </div>
                   )}
                   <div className="min-w-0">
-                    <h3 className="font-semibold text-zinc-900 text-sm leading-tight">{currentBook.title}</h3>
+                    <h3 className="font-semibold text-zinc-900 text-sm leading-tight">
+                      {currentBook.title}
+                    </h3>
                     {currentBook.authors?.length && (
-                      <p className="text-xs text-zinc-500 mt-0.5">{currentBook.authors.join(', ')}</p>
+                      <p className="text-xs text-zinc-500 mt-0.5">
+                        {currentBook.authors.join(', ')}
+                      </p>
                     )}
                     {currentBook.avg_rating && (
                       <p className="text-xs text-amber-600 mt-0.5">
-                        <Stars rating={currentBook.avg_rating} /> {currentBook.avg_rating.toFixed(2)}
+                        <Stars rating={currentBook.avg_rating} />{' '}
+                        {currentBook.avg_rating.toFixed(2)}
                       </p>
                     )}
-                    {currentBook.darkness_level != null && currentBook.darkness_level >= 1 && (
-                      <p className="text-xs text-zinc-500 mt-0.5">
-                        {'🕯️'.repeat(currentBook.darkness_level)}{' '}
-                        {['', 'Lighthearted', 'Mild', 'Moderate', 'Dark', 'Brutal'][currentBook.darkness_level]}
-                      </p>
-                    )}
+                    {currentBook.darkness_level != null &&
+                      currentBook.darkness_level >= 1 && (
+                        <p className="text-xs text-zinc-500 mt-0.5">
+                          {'🕯️'.repeat(currentBook.darkness_level)}{' '}
+                          {
+                            [
+                              '',
+                              'Lighthearted',
+                              'Mild',
+                              'Moderate',
+                              'Dark',
+                              'Brutal',
+                            ][currentBook.darkness_level]
+                          }
+                        </p>
+                      )}
                     {currentBook.tropes && currentBook.tropes.length > 0 && (
                       <div className="flex flex-wrap gap-1 mt-1">
                         {currentBook.tropes.slice(0, 2).map((t) => (
-                          <span key={t} className="text-xs bg-purple-100 text-purple-800 px-2 py-0.5 rounded-full">{t}</span>
+                          <span
+                            key={t}
+                            className="text-xs bg-purple-100 text-purple-800 px-2 py-0.5 rounded-full"
+                          >
+                            {t}
+                          </span>
                         ))}
                       </div>
                     )}
                   </div>
                 </div>
                 {currentBook.synopsis && (
-                  <p className="text-xs text-zinc-600 leading-relaxed line-clamp-4">{currentBook.synopsis}</p>
+                  <p className="text-xs text-zinc-600 leading-relaxed line-clamp-4">
+                    {currentBook.synopsis}
+                  </p>
                 )}
                 {currentBook.subgenres?.length && (
                   <div className="flex flex-wrap gap-1">
                     {currentBook.subgenres.slice(0, 3).map((s) => (
-                      <span key={s} className="text-xs bg-amber-100 text-amber-800 px-2 py-0.5 rounded-full">{s}</span>
+                      <span
+                        key={s}
+                        className="text-xs bg-amber-100 text-amber-800 px-2 py-0.5 rounded-full"
+                      >
+                        {s}
+                      </span>
                     ))}
                   </div>
                 )}
                 {currentBook.slug && (
-                  <a href={`/books/${currentBook.slug}`} className="text-xs text-amber-700 hover:text-amber-900 underline">
+                  <a
+                    href={`/books/${currentBook.slug}`}
+                    className="text-xs text-amber-700 hover:text-amber-900 underline"
+                  >
                     View full details →
                   </a>
                 )}
                 {hasMore && (
-                  <p className="text-xs text-amber-600 text-center">{books.length} books match · #{bookIndex + 1}</p>
+                  <p className="text-xs text-amber-600 text-center">
+                    {books.length} books match · #{bookIndex + 1}
+                  </p>
                 )}
               </div>
             )}
