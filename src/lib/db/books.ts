@@ -1,4 +1,5 @@
 import { supabaseClient } from '../supabaseClient';
+import { withRetry } from './retry';
 import type {
   Book,
   BookInput,
@@ -169,11 +170,9 @@ export async function getBooks(
  * Get a single book by slug
  */
 export async function getBookBySlug(slug: string): Promise<Book | null> {
-  const { data, error } = await supabaseClient
-    .from('books')
-    .select('*')
-    .eq('slug', slug)
-    .single();
+  const { data, error } = await withRetry(() =>
+    supabaseClient.from('books').select('*').eq('slug', slug).single(),
+  );
 
   if (error || !data) return null;
   return data;
@@ -317,11 +316,13 @@ export async function getAllSeries(): Promise<{ name: string; slug: string; book
  * Get all books by a specific author name
  */
 export async function getBooksByAuthor(authorName: string): Promise<Book[]> {
-  const { data } = await supabaseClient
-    .from('books')
-    .select('slug, title, cover_url, series, series_number, avg_rating, publication_year, page_count, darkness_level, subgenres, tropes, tone, synopsis')
-    .contains('authors', [authorName])
-    .order('publication_year', { ascending: true, nullsFirst: false });
+  const { data } = await withRetry(() =>
+    supabaseClient
+      .from('books')
+      .select('slug, title, cover_url, series, series_number, avg_rating, publication_year, page_count, darkness_level, subgenres, tropes, tone, synopsis')
+      .contains('authors', [authorName])
+      .order('publication_year', { ascending: true, nullsFirst: false }),
+  );
 
   return (data || []) as unknown as Book[];
 }

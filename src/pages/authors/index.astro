@@ -1,6 +1,7 @@
 ---
 import Layout from '../../components/Layout.astro';
 import { supabaseClient } from '../../lib/supabaseClient';
+import { hasAuthCookie } from '../../lib/auth';
 
 type AuthorRow = {
   name: string;
@@ -74,6 +75,10 @@ function authorColor(name: string): string {
   let h = 0;
   for (const c of name) h = (h * 31 + c.charCodeAt(0)) & 0xff;
   return palette[h % palette.length];
+}
+
+if (!hasAuthCookie(Astro.request)) {
+  Astro.response.headers.set('Cache-Control', 'public, max-age=3600, s-maxage=3600');
 }
 ---
 

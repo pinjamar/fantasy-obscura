@@ -3,6 +3,7 @@ import Layout from '../../components/Layout.astro'
 import { BOOKS_LIKE, darknessCandles, getHeat } from '../../data/books-like'
 import { supabaseClient } from '../../lib/supabaseClient'
 import BooksLikeMe from '../../components/BooksLikeMe'
+import { hasAuthCookie } from '../../lib/auth'
 
 // Fetch DB tropes for all guide source books in one query
 // Use title-based slugs (how books are stored in DB), not guide short-IDs like 'acotar'
@@ -33,6 +34,10 @@ const booksLikePageJsonLd = JSON.stringify({
   description: "Curated 'Books Like X' guides for fantasy readers. Darkness ratings, honest caveats, and picks that actually match.",
   url: 'https://thegrimoire.co/books-like/',
 });
+
+if (!hasAuthCookie(Astro.request)) {
+  Astro.response.headers.set('Cache-Control', 'public, max-age=3600, s-maxage=3600');
+}
 ---
 
 <Layout

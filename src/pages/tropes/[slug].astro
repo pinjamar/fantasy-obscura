@@ -6,6 +6,7 @@ import { supabaseClient } from '../../lib/supabaseClient';
 import { normalizeCoverUrl } from '../../lib/covers';
 import { renderEditorial, splitEditorialParagraphs, stripEditorial } from '../../lib/render-editorial';
 import { getTropeIcon } from '../../lib/trope-icons';
+import { hasAuthCookie } from '../../lib/auth';
 
 const { slug } = Astro.params;
 if (!slug) return Astro.redirect('/tropes');
@@ -172,6 +173,10 @@ const tropeBreadcrumbJsonLd = JSON.stringify({
     { '@type': 'ListItem', position: 2, name: trope.name, item: `https://thegrimoire.co/tropes/${slug}/` },
   ],
 });
+
+if (!hasAuthCookie(Astro.request)) {
+  Astro.response.headers.set('Cache-Control', 'public, max-age=3600, s-maxage=3600');
+}
 ---
 
 <Layout

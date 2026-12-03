@@ -3,6 +3,7 @@ import Layout from '../../components/Layout.astro'
 import { BOOKS_LIKE, getBooksLikeEntry, getDarkness, darknessCandles, getHeat } from '../../data/books-like'
 import { READING_ORDERS } from '../../data/reading-orders'
 import { supabaseClient } from '../../lib/supabaseClient'
+import { hasAuthCookie } from '../../lib/auth'
 
 const { slug } = Astro.params
 if (!slug) return Astro.redirect('/books-like/')
@@ -130,6 +131,10 @@ const breadcrumbJsonLd = JSON.stringify({
     { '@type': 'ListItem', position: 2, name: source.title, item: `${SITE}/books-like/${entry.slug}/` },
   ],
 });
+
+if (!hasAuthCookie(Astro.request)) {
+  Astro.response.headers.set('Cache-Control', 'public, max-age=3600, s-maxage=3600');
+}
 ---
 
 <Layout

@@ -1,4 +1,5 @@
 import { supabaseClient } from '../supabaseClient';
+import { withRetry } from './retry';
 
 export type AuthorProfile = {
   id: string;
@@ -14,11 +15,9 @@ export type AuthorProfile = {
 };
 
 export async function getAuthorProfile(slug: string): Promise<AuthorProfile | null> {
-  const { data, error } = await supabaseClient
-    .from('authors')
-    .select('*')
-    .eq('slug', slug)
-    .single();
+  const { data, error } = await withRetry(() =>
+    supabaseClient.from('authors').select('*').eq('slug', slug).single(),
+  );
 
   if (error || !data) return null;
   return data as AuthorProfile;

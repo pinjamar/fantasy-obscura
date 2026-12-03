@@ -1,5 +1,5 @@
 import { defineMiddleware } from 'astro:middleware';
-import { createSupabaseServerClient } from './lib/auth';
+import { createSupabaseServerClient, hasAuthCookie } from './lib/auth';
 
 export const onRequest = defineMiddleware(async (context, next) => {
   const responseHeaders = new Headers();
@@ -7,10 +7,7 @@ export const onRequest = defineMiddleware(async (context, next) => {
   // Skip Supabase entirely for anonymous visitors (no auth cookie present).
   // This avoids a network round trip on every public page request and prevents
   // Cloudflare Worker CPU/startup limit errors (error 1102) for non-logged-in users.
-  const cookie = context.request.headers.get('Cookie') ?? '';
-  const hasAuthCookie = cookie.includes('sb-') || cookie.includes('supabase');
-
-  if (!hasAuthCookie) {
+  if (!hasAuthCookie(context.request)) {
     context.locals.user = null;
     context.locals.userProfile = null;
     return next();

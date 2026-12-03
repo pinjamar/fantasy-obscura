@@ -4,6 +4,7 @@ import { getBooksByAuthor } from '../../lib/db/books';
 import { getAuthorProfile } from '../../lib/db/authors';
 import { supabaseClient } from '../../lib/supabaseClient';
 import { normalizeCoverUrl } from '../../lib/covers';
+import { hasAuthCookie } from '../../lib/auth';
 
 const { slug } = Astro.params;
 
@@ -743,6 +744,12 @@ const authorBreadcrumbJsonLd = JSON.stringify({
     { '@type': 'ListItem', position: 2, name: authorName, item: `${SITE}/authors/${slug}/` },
   ],
 });
+
+// No per-user personalization on this page, but an auth cookie can still
+// trigger a Set-Cookie (token refresh) on the response — never cache that.
+if (!hasAuthCookie(Astro.request)) {
+  Astro.response.headers.set('Cache-Control', 'public, max-age=3600, s-maxage=3600');
+}
 ---
 
 <Layout title={`${authorName} | Fantasy Books & Series | The Grimoire`} description={metaDescription} image={profile?.photo_url || undefined} noindex={books.length < 3 || !profile?.writing_style || !profile?.best_starting_point}>

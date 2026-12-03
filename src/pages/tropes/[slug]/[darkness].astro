@@ -6,6 +6,7 @@ import { supabaseClient } from '../../../lib/supabaseClient';
 import { normalizeCoverUrl } from '../../../lib/covers';
 import { renderEditorial, splitEditorialParagraphs } from '../../../lib/render-editorial';
 import { getTropeIcon } from '../../../lib/trope-icons';
+import { hasAuthCookie } from '../../../lib/auth';
 
 const DARKNESS_MAP: Record<string, number> = {
   lighthearted: 1, mild: 2, moderate: 3, dark: 4, brutal: 5,
@@ -119,6 +120,10 @@ const breadcrumbJsonLd = JSON.stringify({
     { '@type': 'ListItem', position: 3, name: darknessLabel, item: `https://thegrimoire.co/tropes/${slug}/${darkness}/` },
   ],
 });
+
+if (!hasAuthCookie(Astro.request)) {
+  Astro.response.headers.set('Cache-Control', 'public, max-age=3600, s-maxage=3600');
+}
 ---
 
 <Layout

@@ -6,6 +6,7 @@ import type { ReadingOrderEntry } from '../../data/reading-orders';
 import { getAllSeries, getBooksBySeries, authorToSlug } from '../../lib/db/books';
 import { supabaseClient } from '../../lib/supabaseClient';
 import { READING_ORDER_IMAGE_SLUG, readingOrderSrcset, readingOrderFallback } from '../../data/image-map';
+import { hasAuthCookie } from '../../lib/auth';
 import { BOOKS_LIKE } from '../../data/books-like';
 
 const { slug } = Astro.params;
@@ -412,6 +413,10 @@ const readingOrderBreadcrumbJsonLd = JSON.stringify({
     { '@type': 'ListItem', position: 2, name: seriesName, item: `${SITE}/reading-orders/${slug}/` },
   ],
 });
+
+if (!hasAuthCookie(Astro.request)) {
+  Astro.response.headers.set('Cache-Control', 'public, max-age=3600, s-maxage=3600');
+}
 ---
 
 <Layout title={pageTitle} description={pageDesc} image={heroImageUrl || undefined}>

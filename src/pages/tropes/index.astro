@@ -2,6 +2,7 @@
 import Layout from '../../components/Layout.astro';
 import { TROPES_BY_CATEGORY } from '../../data/tropes';
 import { getTropeIcon } from '../../lib/trope-icons';
+import { hasAuthCookie } from '../../lib/auth';
 
 const CATEGORY_META = {
   character:    { label: 'Character Tropes',    emoji: '🧙', desc: 'Who the protagonist is and what defines them.' },
@@ -17,6 +18,10 @@ const tropesPageJsonLd = JSON.stringify({
   description: 'Browse fantasy tropes by category - character, relationship, plot, and world & magic.',
   url: 'https://thegrimoire.co/tropes/',
 });
+
+if (!hasAuthCookie(Astro.request)) {
+  Astro.response.headers.set('Cache-Control', 'public, max-age=3600, s-maxage=3600');
+}
 ---
 
 <Layout

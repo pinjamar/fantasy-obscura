@@ -5,6 +5,7 @@ import { READING_ORDERS } from '../../data/reading-orders';
 import { CURATED_SLUGS } from '../../lib/curated-slugs';
 import { getApprovedTags } from '../../lib/db/tags';
 import { supabaseClient } from '../../lib/supabaseClient';
+import { hasAuthCookie } from '../../lib/auth';
 import AddToShelf from '../../components/AddToShelf';
 import FavouriteButton from '../../components/FavouriteButton';
 import CommunityTags from '../../components/CommunityTags';
@@ -155,6 +156,16 @@ const bookSchemaJsonLd = JSON.stringify({
   inLanguage: 'en',
   ...(book.series ? { isPartOf: { '@type': 'BookSeries', name: book.series } } : {}),
 });
+
+// FavouriteButton/AddToShelf bake Astro.locals.user?.id into the SSR'd island
+// props, so only cache the anonymous render — caching a logged-in user's
+// render would leak their userId into the shared cached HTML. Gate on the
+// cookie itself, not just locals.user: a present-but-expired auth cookie can
+// still trigger a Set-Cookie (token refresh/clear) even when locals.user ends
+// up null, and that Set-Cookie must never be cached and replayed either.
+if (!hasAuthCookie(Astro.request)) {
+  Astro.response.headers.set('Cache-Control', 'public, max-age=3600, s-maxage=3600');
+}
 ---
 
 <Layout

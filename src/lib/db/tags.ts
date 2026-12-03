@@ -1,4 +1,5 @@
 import { supabaseClient } from '../supabaseClient';
+import { withRetry } from './retry';
 
 export type BookTag = {
   id: string;
@@ -11,12 +12,14 @@ export type BookTag = {
  * Fetch approved community tags for a book.
  */
 export async function getApprovedTags(bookId: string): Promise<BookTag[]> {
-  const { data, error } = await supabaseClient
-    .from('book_tags')
-    .select('id, tag_slug, tag_name, created_at')
-    .eq('book_id', bookId)
-    .eq('approved', true)
-    .order('created_at', { ascending: true });
+  const { data, error } = await withRetry(() =>
+    supabaseClient
+      .from('book_tags')
+      .select('id, tag_slug, tag_name, created_at')
+      .eq('book_id', bookId)
+      .eq('approved', true)
+      .order('created_at', { ascending: true }),
+  );
 
   if (error) return [];
   return (data as BookTag[]) ?? [];
