@@ -178,6 +178,41 @@ export async function getBookBySlug(slug: string): Promise<Book | null> {
   return data;
 }
 
+export type BookTagRow = { id: string; tag_slug: string; tag_name: string; created_at: string };
+export type SimilarBookRow = {
+  id: string; title: string; slug: string | null; authors: string[] | null;
+  cover_url: string | null; avg_rating: number | null;
+  subgenres: string[] | null; tropes: string[] | null;
+  series: string | null; series_number: number | null;
+};
+
+/**
+ * Book + its approved community tags + its similar-books list, in one
+ * Supabase round trip via the `get_book_page_data` Postgres function
+ * (combines what used to be 3 separate calls: getBookBySlug, getApprovedTags,
+ * and the get_similar_books RPC).
+ */
+export async function getBookPageData(slug: string): Promise<{
+  book: Book | null;
+  tags: BookTagRow[];
+  similar: SimilarBookRow[];
+}> {
+  // `get_book_page_data` was created via raw SQL, not Supabase's type-gen
+  // flow, so it isn't in the generated Database['Functions'] map — same
+  // reason the existing get_similar_books call already needed `as any`.
+  const { data, error } = await withRetry(() =>
+    (supabaseClient as any).rpc('get_book_page_data', { p_slug: slug }),
+  );
+
+  if (error || !data) return { book: null, tags: [], similar: [] };
+  const result = data as { book: Book | null; tags: BookTagRow[]; similar: SimilarBookRow[] };
+  return {
+    book: result.book ?? null,
+    tags: result.tags ?? [],
+    similar: result.similar ?? [],
+  };
+}
+
 /**
  * Create a new book
  */

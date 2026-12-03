@@ -1,10 +1,8 @@
 ---
 import Layout from '../../components/Layout.astro';
-import { getBookBySlug, authorToSlug } from '../../lib/db/books';
+import { getBookPageData, authorToSlug } from '../../lib/db/books';
 import { READING_ORDERS } from '../../data/reading-orders';
 import { CURATED_SLUGS } from '../../lib/curated-slugs';
-import { getApprovedTags } from '../../lib/db/tags';
-import { supabaseClient } from '../../lib/supabaseClient';
 import { hasAuthCookie } from '../../lib/auth';
 import AddToShelf from '../../components/AddToShelf';
 import FavouriteButton from '../../components/FavouriteButton';
@@ -18,8 +16,8 @@ const { slug } = Astro.params;
 if (!slug) return Astro.redirect('/books');
 
 const isIndexed = CURATED_SLUGS.has(slug);
-const bookOrNull = await getBookBySlug(slug);
-if (!bookOrNull) {
+const pageData = await getBookPageData(slug);
+if (!pageData.book) {
   for (const order of READING_ORDERS) {
     const allBooks = order.groups ? order.groups.flatMap(g => g.books) : (order.books ?? []);
     if (allBooks.some(b => b.slug === slug && b.status === 'upcoming')) {
@@ -28,7 +26,7 @@ if (!bookOrNull) {
   }
   return new Response(null, { status: 404, statusText: 'Not Found' });
 }
-const book = bookOrNull;
+const book = pageData.book;
 
 const booksLikeEntry = BOOKS_LIKE.find(e => e.slug === slug) ?? null;
 const readingOrderSlug =
@@ -36,7 +34,7 @@ const readingOrderSlug =
   ?? READING_ORDERS.find(e => e.name === book.series)?.slug
   ?? null;
 
-const approvedTags = await getApprovedTags(book.id);
+const approvedTags = pageData.tags;
 const seriesSlug = book.series
   ? (READING_ORDERS.find((e) => e.name === book.series)?.slug
     ?? book.series.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''))
@@ -86,19 +84,8 @@ const readHours = book.page_count ? Math.round(book.page_count / 48) : null;
 
 
 // Similar books — score by subgenre overlap (×2) + trope overlap, tiebreak by rating
-type SimilarBookRow = {
-  id: string; title: string; slug: string | null; authors: string[] | null;
-  cover_url: string | null; avg_rating: number | null;
-  subgenres: string[] | null; tropes: string[] | null;
-  series: string | null; series_number: number | null;
-};
-const { data: similarBooksData } = await (supabaseClient as any).rpc('get_similar_books', {
-  p_book_id:   book.id,
-  p_subgenres: book.subgenres ?? [],
-  p_tropes:    book.tropes ?? [],
-  p_series:    book.series ?? null,
-}) as { data: SimilarBookRow[] | null };
-const similarBooks = similarBooksData ?? [];
+// (computed server-side by get_book_page_data, which calls get_similar_books internally)
+const similarBooks = pageData.similar;
 
 // Normalise authors: some DB entries have both names merged into one string
 // e.g. ["Mo Xiang Tong Xiu, Andrea Kriz"] → ["Mo Xiang Tong Xiu", "Andrea Kriz"]
