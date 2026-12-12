@@ -1,7 +1,23 @@
 import { defineMiddleware } from 'astro:middleware';
 import { createSupabaseServerClient, hasAuthCookie } from './lib/auth';
 
+// Routes exempt from the trailing-slash redirect: API handlers, auth
+// form targets, and Astro's own asset bundles all expect exact paths.
+const SLASH_REDIRECT_EXEMPT_PREFIXES = ['/api/', '/auth/', '/_astro/'];
+const HAS_FILE_EXTENSION = /\.[a-zA-Z0-9]+$/;
+
 export const onRequest = defineMiddleware(async (context, next) => {
+  const { request, url } = context;
+
+  if (
+    (request.method === 'GET' || request.method === 'HEAD') &&
+    !url.pathname.endsWith('/') &&
+    !SLASH_REDIRECT_EXEMPT_PREFIXES.some((p) => url.pathname.startsWith(p)) &&
+    !HAS_FILE_EXTENSION.test(url.pathname)
+  ) {
+    return context.redirect(`${url.pathname}/${url.search}`, 301);
+  }
+
   const responseHeaders = new Headers();
 
   // Skip Supabase entirely for anonymous visitors (no auth cookie present).
