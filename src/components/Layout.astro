@@ -13,7 +13,10 @@ const displayName = userProfile?.display_name || '';
 const avatarInitials = (displayName || user?.email || '').slice(0, 2).toUpperCase();
 
 const SITE = 'https://thegrimoire.co';
-const canonicalUrl = new URL(Astro.url.pathname, SITE).toString();
+const normalizedPath = Astro.url.pathname.endsWith('/')
+  ? Astro.url.pathname
+  : `${Astro.url.pathname}/`;
+const canonicalUrl = `${SITE}${normalizedPath}`;
 const ogImage = image || `${SITE}/og-default.png`;
 const websiteJsonLd = JSON.stringify({
   '@context': 'https://schema.org',
@@ -59,6 +62,7 @@ const websiteJsonLd = JSON.stringify({
 
     <!-- Twitter / X -->
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content={canonicalUrl} />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={ogImage} />
