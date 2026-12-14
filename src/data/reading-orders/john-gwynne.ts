@@ -5,12 +5,12 @@ export const johnGwynne: ReadingOrderEntry = {
   name: 'John Gwynne',
   author: 'John Gwynne',
   seriesStatus: 'ongoing',
-  seriesStatusLabel: '📖 Ongoing - 3 complete series; The Wolves of War due Nov 2026',
+  seriesStatusLabel: '📖 Ongoing - 3 complete series; The Wolves of War (Wolfheart Chronicles #1) released Nov 2026',
   description:
-    "John Gwynne writes traditional epic fantasy built around visceral, tactically detailed battle scenes and found-family ensemble casts. He has three complete series: The Faithful and the Fallen is a four-book good-vs-evil war epic set in the Banished Lands, one of the most satisfying complete epics in recent genre fiction. Of Blood and Bone continues in the same world 130 years later with a new cast. The Bloodsworn Saga is an entirely separate Norse-mythology world and his best work to date. A fourth series (The Wolfheart Chronicles, a Slavic-mythology duology) begins November 2026. The two Banished Lands series share a world and history; the Bloodsworn Saga and Wolfheart Chronicles are each independent worlds.",
+    "John Gwynne writes traditional epic fantasy built around visceral, tactically detailed battle scenes and found-family ensemble casts. He has three complete series: The Faithful and the Fallen is a four-book good-vs-evil war epic set in the Banished Lands, one of the most satisfying complete epics in recent genre fiction. Of Blood and Bone continues in the same world 130 years later with a new cast. The Bloodsworn Saga is an entirely separate Norse-mythology world and his best work to date. A fourth series (The Wolfheart Chronicles, a Slavic-mythology duology) began in November 2026 with The Wolves of War. The two Banished Lands series share a world and history; the Bloodsworn Saga and Wolfheart Chronicles are each independent worlds.",
   darknessDisplay: '🕯️🕯️🕯️🕯️ Dark - high death toll, visceral battle violence',
   orderNote:
-    'Four series across three worlds. Two share a world, two do not. The Faithful and the Fallen and Of Blood and Bone are both set in the Banished Lands but 130 years apart; either can be read first. The Bloodsworn Saga is a complete Norse-world trilogy (independent, no prior Gwynne reading required). The Wolfheart Chronicles is a new Slavic-world duology beginning November 2026, also independent. Start with either The Shadow of the Gods or Malice. There is no wrong choice.',
+    'Four series across three worlds. Two share a world, two do not. The Faithful and the Fallen and Of Blood and Bone are both set in the Banished Lands but 130 years apart; either can be read first. The Bloodsworn Saga is a complete Norse-world trilogy (independent, no prior Gwynne reading required). The Wolfheart Chronicles is a new Slavic-world duology that began in November 2026 with The Wolves of War, also independent. Start with either The Shadow of the Gods or Malice. There is no wrong choice.',
   groups: [
     {
       label: 'The Faithful and the Fallen',
@@ -118,16 +118,16 @@ export const johnGwynne: ReadingOrderEntry = {
     },
     {
       label: 'The Wolfheart Chronicles',
-      sublabel: 'new Slavic world - duology, upcoming',
+      sublabel: 'new Slavic world - duology, in progress',
       noteType: 'optional',
       note: "A completely new world: no connection to the Banished Lands or the Norse world of Vigrið. Slavic mythology inspired: ancient magic, brutal high-stakes combat, heroic sacrifice. Same ensemble instincts and warband register as Gwynne's previous series. A planned duology.",
       books: [
         {
           title: 'The Wolves of War',
-          slug: null,
-          status: 'upcoming',
-          note: 'First book of the Wolfheart Chronicles duology. Set in a Slavic-mythology inspired world. Due November 2026.',
-          page_count: null,
+          slug: 'the-wolves-of-war',
+          status: 'mandatory',
+          note: "First book of the Wolfheart Chronicles duology, released November 2026. Ivan, a conquered Clansman, will do anything to protect his daughter Halia, who has been trapped in her own body since birth but dreams of running with wolves. As two princes clash and an iron-toothed witch haunts the shadows, Halia's awakening powers may be the only way her family survives.",
+          page_count: 496,
           publication_year: 2026,
         },
         {

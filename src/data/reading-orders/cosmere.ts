@@ -5,7 +5,7 @@ export const cosmere: ReadingOrderEntry = {
   name: "Sanderson's Cosmere",
   author: 'Brandon Sanderson',
   seriesStatus: 'ongoing',
-  seriesStatusLabel: '⏳ Ongoing - next: The Fires of December, Dec 2026',
+  seriesStatusLabel: '⏳ Ongoing - The Fires of December released Dec 2026',
   description:
     'A shared universe spanning multiple worlds and series, where every magic system follows strict internal rules and every book is quietly connected to every other. Mistborn, Stormlight Archive, Warbreaker, Elantris: all take place on different planets in the same universe, governed by the same underlying cosmology, and visited by the same mysterious traveler. A single author has pre-planned interconnected storylines across dozens of books, multiple in-universe planets, and a multi-decade publication window under one shared cosmology. This guide covers the full reading order: which series to start with, where the novellas slot in, and when the threads converge.',
   darknessDisplay:
@@ -307,10 +307,10 @@ export const cosmere: ReadingOrderEntry = {
         {
           title: 'The Fires of December',
           slug: 'the-fires-of-december',
-          status: 'upcoming',
+          status: 'optional',
           seriesLabel: "Hoid's Travails #3",
-          note: 'Upcoming December 8, 2026. The third Hoid standalone: follows Hoid on a new world.',
-          page_count: null,
+          note: 'Released December 8, 2026. The third Hoid standalone: a slow-burn romance with apocalyptic stakes, narrated by Hoid, about December, an orphaned foundling who must warn a king\'s court of a coming plague.',
+          page_count: 384,
           publication_year: 2026,
         },
       ],

@@ -6,13 +6,13 @@ export const caraval: ReadingOrderEntry = {
   author: 'Stephanie Garber',
   seriesStatus: 'ongoing',
   seriesStatusLabel:
-    '📖 Ongoing - Caraval trilogy complete; The Mirror of Infinite Endings due Sep 2026',
+    '📖 Ongoing - Caraval trilogy complete; Once Upon a Broken Heart now 4 books with The Mirror of Infinite Endings (2026)',
   description:
-    "Stephanie Garber's Caraval world spans two connected trilogies set in the same universe: a world of immortal beings called Fates who make dangerous binding deals, and a legendary traveling show called Caraval where illusion and reality are indistinguishable. The original Caraval Trilogy follows sisters Scarlett and Tella as they enter the game, which promises a wish to its winner and punishes everyone who plays carelessly. The second trilogy (Once Upon a Broken Heart) follows new protagonist Evangeline Fox and centers on Jacks, the Prince of Hearts: a Fate introduced in the first series whose nature and curse become the subject of the second. The tone is atmospheric, fairy-tale gothic, and built around bargains with real consequences. Both trilogies are complete, with a fourth Once Upon a Broken Heart book due September 2026.",
+    "Stephanie Garber's Caraval world spans two connected trilogies set in the same universe: a world of immortal beings called Fates who make dangerous binding deals, and a legendary traveling show called Caraval where illusion and reality are indistinguishable. The original Caraval Trilogy follows sisters Scarlett and Tella as they enter the game, which promises a wish to its winner and punishes everyone who plays carelessly. The second trilogy (Once Upon a Broken Heart) follows new protagonist Evangeline Fox and centers on Jacks, the Prince of Hearts: a Fate introduced in the first series whose nature and curse become the subject of the second. The tone is atmospheric, fairy-tale gothic, and built around bargains with real consequences. Both trilogies are complete; a fourth Once Upon a Broken Heart book, The Mirror of Infinite Endings, released in September 2026.",
   darknessDisplay:
     '🕯️🕯️🕯️ Moderate - Fate bargains with real costs, some deaths, dark romantic tension',
   orderNote:
-    'Read the Caraval Trilogy first (Caraval, Legendary, Finale), then Once Upon a Broken Heart. The second series is set in the same world and references events from the first. Jacks appears in Finale; his role in the second series is more legible once the reader already knows what he is. Within each trilogy, reading order is strict. The Mirror of Infinite Endings (a fourth OUABH book) is due September 22, 2026.',
+    'Read the Caraval Trilogy first (Caraval, Legendary, Finale), then Once Upon a Broken Heart. The second series is set in the same world and references events from the first. Jacks appears in Finale; his role in the second series is more legible once the reader already knows what he is. Within each trilogy, reading order is strict. The Mirror of Infinite Endings (a fourth OUABH book) released September 22, 2026.',
   booksLikeSlug: 'caraval',
   cardsPosition: 'above',
   cards: [
@@ -43,7 +43,7 @@ export const caraval: ReadingOrderEntry = {
     },
     {
       title: '📖 Spectacular',
-      body: "A bonus companion story published in 2024. Not part of either trilogy's main plot. Best read after Finale at minimum, after A Curse for True Love for the full context. If both trilogies are done and The Mirror of Infinite Endings (September 2026) is still months away, this is the natural next read.",
+      body: "A bonus companion story published in 2024. Not part of either trilogy's main plot. Best read after Finale at minimum, after A Curse for True Love for the full context.",
       color: 'zinc',
     },
   ],
@@ -90,7 +90,7 @@ export const caraval: ReadingOrderEntry = {
     },
     {
       label: 'Once Upon a Broken Heart',
-      sublabel: 'same world, new protagonist - 3 books complete + 1 upcoming',
+      sublabel: 'same world, new protagonist - 4 books, complete',
       noteType: 'optional',
       note: 'Set in the same world as the Caraval Trilogy but with an entirely new protagonist (Evangeline Fox) and a more romance-forward register. The Fates mythology that was background in the original trilogy moves to the foreground. Jacks is the romantic lead. Events and characters from the Caraval Trilogy are referenced but the new series functions as its own story. Read after the original trilogy.',
       books: [
@@ -120,10 +120,10 @@ export const caraval: ReadingOrderEntry = {
         },
         {
           title: 'The Mirror of Infinite Endings',
-          slug: null,
-          status: 'upcoming',
-          note: 'A fourth book in the Once Upon a Broken Heart series. Due September 22, 2026.',
-          page_count: null,
+          slug: 'the-mirror-of-infinite-endings',
+          status: 'mandatory',
+          note: "A fourth Once Upon a Broken Heart book, released September 2026. Jacks and Evangeline have their happily-ever-after in the Hollow, but a kept secret threatens to unravel it. Features cameos from characters across both trilogies and twenty full-page illustrations.",
+          page_count: 256,
           publication_year: 2026,
         },
       ],

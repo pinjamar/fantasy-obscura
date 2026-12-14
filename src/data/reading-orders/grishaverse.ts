@@ -5,7 +5,7 @@ export const grishaverse: ReadingOrderEntry = {
   name: 'The Grishaverse',
   author: 'Leigh Bardugo',
   seriesStatus: 'ongoing',
-  seriesStatusLabel: '📖 Ongoing - A Darker Shore (Six of Crows #3) due June 2026',
+  seriesStatusLabel: '📖 Ongoing - A Darker Shore (Six of Crows companion) released 2026',
   description:
     "Leigh Bardugo's Grishaverse spans three sub-series in a Russian-inspired world of Grisha magic users, criminal heist crews, and morally complex power politics. The Shadow and Bone trilogy establishes the world: a fractured empire, a living darkness called the Fold, and the girl who discovers she can destroy it. Six of Crows moves to Ketterdam (a Dutch East India Company analogue built on gang politics and a magic-enhancing drug) and is the strongest writing in the series: a heist novel with an ensemble cast Bardugo hasn't matched before or since. The two sub-series share a world but read as different genres: court fantasy versus heist thriller.",
   darknessDisplay: '🕯️🕯️🕯️ Moderate',
@@ -70,10 +70,10 @@ export const grishaverse: ReadingOrderEntry = {
         {
           title: 'A Darker Shore: Letters from Ketterdam',
           slug: 'a-darker-shore',
-          status: 'upcoming',
-          seriesLabel: 'Six of Crows #3',
-          note: 'Expected June 2026. Returns to Ketterdam and the Six of Crows cast.',
-          page_count: null,
+          status: 'supplementary',
+          seriesLabel: 'Six of Crows #2.5',
+          note: 'A short illustrated companion set after Crooked Kingdom: a mystery told through found documents, including private correspondence between Kaz Brekker and an unknown sailor, as investigators piece together a massacre near Ketterdam. Not required to follow the main duology.',
+          page_count: 64,
           publication_year: 2026,
         },
       ],

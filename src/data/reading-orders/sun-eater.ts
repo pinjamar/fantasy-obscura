@@ -40,7 +40,7 @@ export const sunEater: ReadingOrderEntry = {
     },
     {
       title: '🌌 A Complete Story',
-      body: "Shadows Upon Time (2025) is the seventh and final novel; Ruocchio has since moved on to a new, unconnected series called The Doomsong Saga. A hardcover story anthology, Songs of the Sun Eater, arrives in November 2026 with one new story set after the finale, but it adds context rather than continuing the plot.",
+      body: "Shadows Upon Time (2025) is the seventh and final novel; Ruocchio has since moved on to a new, unconnected series called The Doomsong Saga. A hardcover story anthology, Songs of the Sun Eater, released in November 2026 with one new story set after the finale, but it adds context rather than continuing the plot.",
       color: 'zinc',
     },
   ],
@@ -131,8 +131,8 @@ export const sunEater: ReadingOrderEntry = {
     {
       title: 'Songs of the Sun Eater',
       slug: 'songs-of-the-sun-eater',
-      status: 'upcoming',
-      note: "A hardcover anthology gathering thirteen short stories from across the Sun Eater universe, most previously available only as ebooks, plus one new story set after the events of Shadows Upon Time.",
+      status: 'supplementary',
+      note: "Released November 2026. A hardcover anthology gathering thirteen short stories from across the Sun Eater universe, most previously available only as ebooks, plus one new novelette, \"The End of History,\" set after the events of Shadows Upon Time.",
       publication_year: 2026,
     },
   ],

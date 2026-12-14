@@ -5,7 +5,7 @@ export const blackCompany: ReadingOrderEntry = {
   name: 'Chronicles of the Black Company',
   author: 'Glen Cook',
   seriesStatus: 'ongoing',
-  seriesStatusLabel: '📖 Ongoing - They Cry due Nov 2026',
+  seriesStatusLabel: '📖 Ongoing - They Cry (Black Company #11) released Nov 2026',
   description:
     "One of the founding texts of grimdark fantasy, written years before the term existed. The Black Company is a mercenary band that has served under a succession of employers for centuries, keeping its Annals as it goes. The books are narrated by the Company's physician and historian, Croaker, in a clipped and unsentimental military voice unlike anything else in the genre. No chosen ones. No prophecy. Just soldiers doing terrible things in service of worse masters, finding loyalty worth dying for anyway. Glen Cook's influence on modern grimdark is measurable: Abercrombie, Erikson, and Martin have all cited this series. Malazan Book of the Fallen would not exist without it. Start with The Black Company. It is short, dense, and immediately distinctive.",
   darknessDisplay: '🕯️🕯️🕯️🕯️ Dark',
@@ -146,10 +146,10 @@ export const blackCompany: ReadingOrderEntry = {
         },
         {
           title: 'They Cry',
-          slug: null,
-          status: 'upcoming',
+          slug: 'they-cry',
+          status: 'mandatory',
           seriesLabel: 'The Black Company #11',
-          note: 'Upcoming November 2026. Arkana and Shukrat return to An Abode of Raven with new powers; the Steadfast Guardian (Croaker) struggles to hold his humanity while dark forces mobilise against the Company on Hsien.',
+          note: 'Released November 2026. Arkana and Shukrat return to An Abode of Raven with new powers; the Steadfast Guardian (Croaker) struggles to hold his humanity while dark forces mobilise against the Company on Hsien.',
           page_count: 400,
           publication_year: 2026,
         },

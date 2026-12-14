@@ -339,17 +339,17 @@ export const rickRiordan: ReadingOrderEntry = {
     },
     {
       label: 'Camp Half-Blood',
-      sublabel: 'set between Lightning Thief and Sea of Monsters - upcoming series',
+      sublabel: 'set between Lightning Thief and Sea of Monsters - series in progress',
       noteType: 'optional',
       note: 'A four-book middle-grade series set during the autumn between The Lightning Thief and The Sea of Monsters: the year Percy was away and four new demigods arrived at camp. Each book is co-authored with a different author. Percy does not appear; Chiron, Mr D, and other camp regulars do. Read after finishing the main PJO series.',
       books: [
         {
           title: 'The Wild Zone',
-          slug: null,
-          status: 'upcoming',
+          slug: 'the-wild-zone',
+          status: 'mandatory',
           seriesLabel: 'Camp Half-Blood #1',
-          note: 'Katie Kim, a Korean-American daughter of Ares, arrives at camp with a dangerous secret. When campers start disappearing, four new demigods enter a forbidden stretch of forest called The Wild Zone and unleash ancient curses.',
-          page_count: null,
+          note: "Released September 2026. Katie Kim, a daughter of Ares, is led into the forbidden Wild Zone by the Ares cabin's head counselor. When her half-brother Grant goes missing, Katie and the remaining newbies must return to the forest to uncover a dark curse. Co-written with Annabelle Oh.",
+          page_count: 321,
           publication_year: 2026,
         },
         {

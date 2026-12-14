@@ -386,7 +386,7 @@ export const shannara: ReadingOrderEntry = {
       label: 'The First Druids of Shannara',
       sublabel: 'new prequel arc - ongoing from 2025',
       noteType: 'optional',
-      note: 'A new sub-series set at the founding of the Druid order, thousands of years before the original trilogy. Terry Brooks announced a semi-retirement from writing in 2025; Brona (August 2026) is co-authored with Delilah S. Dawson, who will continue the series going forward. Most legible to readers who already know the world.',
+      note: 'A new sub-series set at the founding of the Druid order, thousands of years before the original trilogy. Terry Brooks announced a semi-retirement from writing in 2025; Brona (released August 2026) is co-authored with Delilah S. Dawson, who will continue the series going forward. Most legible to readers who already know the world.',
       books: [
         {
           title: 'Galaphile',
@@ -400,10 +400,10 @@ export const shannara: ReadingOrderEntry = {
         {
           title: 'Brona',
           slug: 'brona',
-          status: 'upcoming',
+          status: 'optional',
           seriesLabel: 'First Druids #2',
-          note: 'Continues the founding era of the Druid order. Co-authored by Terry Brooks and Delilah S. Dawson - the first Shannara novel with a co-author. Expected August 2026.',
-          page_count: null,
+          note: "Released August 2026. Co-authored by Terry Brooks and Delilah S. Dawson - the first Shannara novel with a co-author. Follows Abronja, Galaphile's son, as the dark sorcerer his father once defeated but never destroyed returns, stronger and more deadly than before.",
+          page_count: 368,
           publication_year: 2026,
         },
       ],
@@ -437,7 +437,7 @@ export const shannara: ReadingOrderEntry = {
     },
     {
       title: '✍️ A New Chapter',
-      body: "Terry Brooks semi-retired in 2025, but the world keeps going. The First Druids of Shannara prequel series started with Galaphile (2025) and continues with Brona in August 2026, co-written with Delilah S. Dawson. The Four Lands aren't done yet.",
+      body: "Terry Brooks semi-retired in 2025, but the world keeps going. The First Druids of Shannara prequel series started with Galaphile (2025) and continued with Brona (August 2026), co-written with Delilah S. Dawson. The Four Lands aren't done yet.",
       color: 'zinc',
     },
   ],
@@ -504,7 +504,7 @@ export const shannara: ReadingOrderEntry = {
         'The Sword of Shannara (1977) was published by Del Rey as their debut fantasy title, betting the company\'s genre list on it. It sold over a million copies despite extensive comparisons to Tolkien and established that there was a viable commercial market for secondary-world epic fantasy beyond the Tolkien estate.',
         'Word & Void can be read entirely independently - it is urban fantasy set in modern-day America and does not require any prior Shannara knowledge. It connects to the larger mythology only in Genesis of Shannara.',
         'The Fall of Shannara (2017-2020) concluded the main saga after 43 years and 30+ books, all written by Terry Brooks under a single continuous publication run.',
-        'Terry Brooks announced a semi-retirement in 2025. Brona (August 2026), co-authored with Delilah S. Dawson, is the first Shannara novel with a co-author and continues the new First Druids arc.',
+        'Terry Brooks announced a semi-retirement in 2025. Brona (released August 2026), co-authored with Delilah S. Dawson, is the first Shannara novel with a co-author and continues the new First Druids arc.',
       ],
     },
     {

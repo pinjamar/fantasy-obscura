@@ -5,7 +5,7 @@ export const shadowhunterChronicles: ReadingOrderEntry = {
   name: 'Shadowhunter Chronicles',
   author: 'Cassandra Clare',
   seriesStatus: 'ongoing',
-  seriesStatusLabel: '📖 Ongoing - 5 complete series + The Wicked Powers (in progress)',
+  seriesStatusLabel: '📖 Ongoing - 5 complete series + The Wicked Powers (in progress, book 1 released Nov 2026)',
   description:
     "The Shadowhunter Chronicles spans five interconnected series, each set in a different era and city, all sharing the same hidden world of Shadowhunters (half-angel humans who police demons) and Downworlders (warlocks, vampires, werewolves, faeries). The entry is City of Bones, no exceptions: every series assumes its foundation. The first trilogy is a complete, self-contained arc and a reasonable stopping point. The Infernal Devices (the Victorian London prequel) has tighter plotting and stronger character work than the original series, and its emotional weight is compounded by everything you learn in TMI.",
   darknessDisplay:
@@ -304,10 +304,10 @@ export const shadowhunterChronicles: ReadingOrderEntry = {
         {
           title: 'The Last King of Faerie',
           slug: 'the-last-king-of-faerie',
-          status: 'upcoming',
+          status: 'mandatory',
           seriesLabel: 'The Wicked Powers #1',
-          note: "Not yet published.",
-          page_count: null,
+          note: "Released November 2026. Dru Blackthorn is kidnapped by Prince Ash Morgenstern and held in Faerie, drawn to him despite the danger; meanwhile Kit Herondale and Ty Blackthorn join forces after a shocking disappearance rocks the Shadowhunter world. Opens the final Shadowhunter Chronicles trilogy.",
+          page_count: 576,
           publication_year: 2026,
         },
         {

@@ -150,7 +150,7 @@ export const malazan: ReadingOrderEntry = {
     {
       label: "Erikson's The Witness Trilogy",
       sublabel: 'Direct sequel - Karsa Orlong fulfils his oath',
-      note: 'Set after the events of the main series. Follows Karsa Orlong as he wages his promised war against the gods. Legacies of Betrayal (book 3) is forthcoming.',
+      note: 'Set after the events of the main series. Follows Karsa Orlong as he wages his promised war against the gods. Legacies of Betrayal (book 3) released October 2026; Erikson has said the series will run to a fourth book.',
       noteType: 'optional',
       books: [
         {
@@ -171,11 +171,11 @@ export const malazan: ReadingOrderEntry = {
         },
         {
           title: 'Legacies of Betrayal',
-          slug: null,
-          status: 'upcoming',
-          note: 'Concludes The Witness Trilogy. Forthcoming.',
-          page_count: null,
-          publication_year: null,
+          slug: 'legacies-of-betrayal-erikson',
+          status: 'optional',
+          note: "Released October 2026. The Fifth and Sixth squads are handed a mission in the holy war just ignited out of Seven Cities. Not the series finale: a fourth Tales of Witness book is expected to follow.",
+          page_count: 320,
+          publication_year: 2026,
         },
       ],
     },
